@@ -1,0 +1,593 @@
+{
+  "oracle": {
+    "rows": [
+      {
+        "id": 0,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          240000,
+          240000
+        ],
+        "evidence": [
+          0
+        ],
+        "exact": true
+      },
+      {
+        "id": 1,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          240000,
+          240000
+        ],
+        "evidence": [
+          0,
+          1
+        ],
+        "exact": true
+      },
+      {
+        "id": 2,
+        "domain": "award",
+        "miss": [],
+        "eligible": false,
+        "bounds": [
+          240000,
+          240000
+        ],
+        "evidence": [
+          0,
+          1
+        ],
+        "exact": true
+      },
+      {
+        "id": 3,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          480000,
+          480000
+        ],
+        "evidence": [
+          0,
+          1,
+          3
+        ],
+        "exact": true
+      },
+      {
+        "id": 4,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          480000,
+          500000
+        ],
+        "evidence": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "exact": true
+      },
+      {
+        "id": 5,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          490000,
+          490000
+        ],
+        "evidence": [
+          3,
+          5
+        ],
+        "exact": true
+      },
+      {
+        "id": 6,
+        "domain": "award",
+        "miss": [],
+        "eligible": false,
+        "bounds": [
+          490000,
+          490000
+        ],
+        "evidence": [
+          3,
+          5
+        ],
+        "exact": true
+      },
+      {
+        "id": 7,
+        "domain": "award",
+        "miss": [],
+        "eligible": false,
+        "bounds": [
+          490000,
+          490000
+        ],
+        "evidence": [
+          3,
+          5
+        ],
+        "exact": true
+      },
+      {
+        "id": 8,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          60,
+          60
+        ],
+        "evidence": [
+          8
+        ],
+        "exact": true
+      },
+      {
+        "id": 9,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          60,
+          60
+        ],
+        "evidence": [
+          8,
+          9
+        ],
+        "exact": true
+      },
+      {
+        "id": 10,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": false,
+        "bounds": [
+          60,
+          60
+        ],
+        "evidence": [
+          8,
+          9
+        ],
+        "exact": true
+      },
+      {
+        "id": 11,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          120,
+          120
+        ],
+        "evidence": [
+          8,
+          9,
+          11
+        ],
+        "exact": true
+      },
+      {
+        "id": 12,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          120,
+          125
+        ],
+        "evidence": [
+          8,
+          9,
+          11,
+          12
+        ],
+        "exact": true
+      },
+      {
+        "id": 13,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          122,
+          122
+        ],
+        "evidence": [
+          11,
+          13
+        ],
+        "exact": true
+      }
+    ],
+    "ms_per_sweep": {
+      "sql": [
+        33.329400001093745,
+        33.433000004151836,
+        33.287800004472956,
+        34.55720000783913,
+        33.98249999736436,
+        32.57499999017455,
+        33.768200024496764,
+        33.249499974772334,
+        34.75990000879392,
+        33.63550000358373,
+        33.4928999945987
+      ],
+      "algebra": [
+        7.326199993258342,
+        7.303499995032325,
+        7.67469999846071,
+        7.75910000083968,
+        6.812699983129278,
+        7.375199988018721,
+        7.168300013290718,
+        7.0878000115044415,
+        7.225399982417002,
+        7.3213000141549855,
+        6.7109000228811055
+      ],
+      "conventional": [
+        6.101899984059855,
+        6.270399986533448,
+        6.908100011060014,
+        6.554699997650459,
+        6.36060000397265,
+        6.4255000033881515,
+        5.969199992250651,
+        6.009200005792081,
+        6.302299996605143,
+        6.818499998189509,
+        6.357300007948652
+      ]
+    },
+    "median_ms": {
+      "sql": 33.4928999945987,
+      "algebra": 7.303499995032325,
+      "conventional": 6.357300007948652
+    }
+  },
+  "actual": {
+    "rows": [
+      {
+        "id": 0,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          240000,
+          240000
+        ],
+        "evidence": [
+          0
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 1,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          240000,
+          240000
+        ],
+        "evidence": [
+          0,
+          1
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 2,
+        "domain": "award",
+        "miss": [
+          "amount",
+          "unit",
+          "year"
+        ],
+        "eligible": false,
+        "bounds": [
+          240000,
+          240000
+        ],
+        "evidence": [
+          0,
+          1
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 3,
+        "domain": "award",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          480000,
+          480000
+        ],
+        "evidence": [
+          0,
+          1,
+          3
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 4,
+        "domain": "award",
+        "miss": [],
+        "eligible": false,
+        "bounds": [
+          480000,
+          480000
+        ],
+        "evidence": [
+          0,
+          1,
+          3
+        ],
+        "exact": false,
+        "lineage_match": false
+      },
+      {
+        "id": 5,
+        "domain": "award",
+        "miss": [
+          "origin",
+          "recipient"
+        ],
+        "eligible": false,
+        "bounds": [
+          480000,
+          480000
+        ],
+        "evidence": [
+          0,
+          1,
+          3
+        ],
+        "exact": false,
+        "lineage_match": false
+      },
+      {
+        "id": 6,
+        "domain": "award",
+        "miss": [
+          "mode"
+        ],
+        "eligible": false,
+        "bounds": [
+          480000,
+          480000
+        ],
+        "evidence": [
+          0,
+          1,
+          3
+        ],
+        "exact": false,
+        "lineage_match": false
+      },
+      {
+        "id": 7,
+        "domain": "award",
+        "miss": [
+          "amount",
+          "unit",
+          "year"
+        ],
+        "eligible": false,
+        "bounds": [
+          480000,
+          480000
+        ],
+        "evidence": [
+          0,
+          1,
+          3
+        ],
+        "exact": false,
+        "lineage_match": false
+      },
+      {
+        "id": 8,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          60,
+          60
+        ],
+        "evidence": [
+          8
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 9,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          60,
+          60
+        ],
+        "evidence": [
+          8,
+          9
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 10,
+        "domain": "logistics",
+        "miss": [
+          "mode"
+        ],
+        "eligible": false,
+        "bounds": [
+          60,
+          60
+        ],
+        "evidence": [
+          8,
+          9
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 11,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          120,
+          120
+        ],
+        "evidence": [
+          8,
+          9,
+          11
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 12,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": true,
+        "bounds": [
+          120,
+          125
+        ],
+        "evidence": [
+          8,
+          9,
+          11,
+          12
+        ],
+        "exact": true,
+        "lineage_match": true
+      },
+      {
+        "id": 13,
+        "domain": "logistics",
+        "miss": [],
+        "eligible": false,
+        "bounds": [
+          120,
+          125
+        ],
+        "evidence": [
+          8,
+          9,
+          11,
+          12
+        ],
+        "exact": false,
+        "lineage_match": false
+      }
+    ],
+    "ms_per_sweep": {
+      "sql": [
+        31.714100012322888,
+        33.19240000564605,
+        32.570700015639886,
+        32.86789997946471,
+        32.45300002163276,
+        31.948599993484095,
+        30.64240000094287,
+        32.30900000198744,
+        32.2335000091698,
+        31.996399979107082,
+        30.673400004161522
+      ],
+      "algebra": [
+        7.19760000356473,
+        7.362200005445629,
+        7.760800013784319,
+        6.8768000055570155,
+        6.833799998275936,
+        6.96060000336729,
+        6.845199997769669,
+        6.7746000131592155,
+        6.8854999844916165,
+        7.295099989278242,
+        7.273399998666719
+      ],
+      "conventional": [
+        6.00060002761893,
+        6.652099982602522,
+        6.388900015735999,
+        6.338699982734397,
+        5.936899979133159,
+        7.309099979465827,
+        6.950500013772398,
+        5.928599974140525,
+        6.660800019744784,
+        6.694600015180185,
+        6.898799998452887
+      ]
+    },
+    "median_ms": {
+      "sql": 32.2335000091698,
+      "algebra": 6.96060000336729,
+      "conventional": 6.652099982602522
+    }
+  },
+  "formal_groups": [
+    {
+      "slots": [
+        "amount",
+        "identifier",
+        "mode",
+        "origin",
+        "recipient",
+        "relation",
+        "unit",
+        "year"
+      ],
+      "docs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ]
+}

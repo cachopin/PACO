@@ -1,0 +1,1429 @@
+{
+  "namespace": "golden",
+  "writers": {
+    "A": {
+      "id": "writer:A",
+      "type": "agent",
+      "agent_id": "agent:A",
+      "run_id": "run:A"
+    },
+    "B": {
+      "id": "writer:B",
+      "type": "agent",
+      "agent_id": "agent:B",
+      "run_id": "run:B"
+    },
+    "C": {
+      "id": "writer:C",
+      "type": "agent",
+      "agent_id": "agent:C",
+      "run_id": "run:C"
+    },
+    "C2": {
+      "id": "writer:C2",
+      "type": "agent",
+      "agent_id": "agent:C2",
+      "run_id": "run:C2"
+    },
+    "D": {
+      "id": "writer:D",
+      "type": "agent",
+      "agent_id": "agent:D",
+      "run_id": "run:D"
+    },
+    "undo": {
+      "id": "writer:undo",
+      "type": "agent",
+      "agent_id": "agent:undo",
+      "run_id": "run:undo"
+    }
+  },
+  "batches": {
+    "A": [
+      {
+        "id": "event:e:a",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:e:a",
+        "source_event_id": "e:a",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:a",
+          "source_id": "synthetic:e:a",
+          "source_text": "Synthetic documented e:a",
+          "author_label": "Original author e:a",
+          "observed_at": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:e:alt",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:e:alt",
+        "source_event_id": "e:alt",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:alt",
+          "source_id": "synthetic:e:alt",
+          "source_text": "Synthetic documented e:alt",
+          "author_label": "Original author e:alt",
+          "observed_at": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:e:contract",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:e:contract",
+        "source_event_id": "e:contract",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:contract",
+          "source_id": "synthetic:e:contract",
+          "source_text": "Synthetic documented e:contract",
+          "author_label": "Original author e:contract",
+          "observed_at": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:acme",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:acme",
+        "source_event_id": "acme",
+        "payload": {
+          "kind": "entity",
+          "id": "acme",
+          "label": "acme",
+          "type_candidate": "organization"
+        }
+      },
+      {
+        "id": "event:acme-sl",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:acme-sl",
+        "source_event_id": "acme-sl",
+        "payload": {
+          "kind": "entity",
+          "id": "acme-sl",
+          "label": "acme-sl",
+          "type_candidate": "organization"
+        }
+      },
+      {
+        "id": "event:globex",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:globex",
+        "source_event_id": "globex",
+        "payload": {
+          "kind": "entity",
+          "id": "globex",
+          "label": "globex",
+          "type_candidate": "organization"
+        }
+      },
+      {
+        "id": "event:unrelated",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:unrelated",
+        "source_event_id": "unrelated",
+        "payload": {
+          "kind": "entity",
+          "id": "unrelated",
+          "label": "unrelated",
+          "type_candidate": "organization"
+        }
+      },
+      {
+        "id": "event:parent:a",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:parent:a",
+        "source_event_id": "parent:a",
+        "payload": {
+          "kind": "entity",
+          "id": "parent:a",
+          "label": "parent:a",
+          "type_candidate": "organization"
+        }
+      },
+      {
+        "id": "event:parent:a2",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:parent:a2",
+        "source_event_id": "parent:a2",
+        "payload": {
+          "kind": "entity",
+          "id": "parent:a2",
+          "label": "parent:a2",
+          "type_candidate": "organization"
+        }
+      },
+      {
+        "id": "event:parent:g",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:parent:g",
+        "source_event_id": "parent:g",
+        "payload": {
+          "kind": "entity",
+          "id": "parent:g",
+          "label": "parent:g",
+          "type_candidate": "organization"
+        }
+      },
+      {
+        "id": "event:hq:a",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:hq:a",
+        "source_event_id": "hq:a",
+        "payload": {
+          "kind": "entity",
+          "id": "hq:a",
+          "label": "hq:a",
+          "type_candidate": "office"
+        }
+      },
+      {
+        "id": "event:hq:g",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:hq:g",
+        "source_event_id": "hq:g",
+        "payload": {
+          "kind": "entity",
+          "id": "hq:g",
+          "label": "hq:g",
+          "type_candidate": "office"
+        }
+      },
+      {
+        "id": "event:Madrid",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:Madrid",
+        "source_event_id": "Madrid",
+        "payload": {
+          "kind": "entity",
+          "id": "Madrid",
+          "label": "Madrid",
+          "type_candidate": "city"
+        }
+      },
+      {
+        "id": "event:Paris",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:Paris",
+        "source_event_id": "Paris",
+        "payload": {
+          "kind": "entity",
+          "id": "Paris",
+          "label": "Paris",
+          "type_candidate": "city"
+        }
+      },
+      {
+        "id": "event:Spain",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:Spain",
+        "source_event_id": "Spain",
+        "payload": {
+          "kind": "entity",
+          "id": "Spain",
+          "label": "Spain",
+          "type_candidate": "country"
+        }
+      },
+      {
+        "id": "event:France",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:France",
+        "source_event_id": "France",
+        "payload": {
+          "kind": "entity",
+          "id": "France",
+          "label": "France",
+          "type_candidate": "country"
+        }
+      },
+      {
+        "id": "event:Europe",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:Europe",
+        "source_event_id": "Europe",
+        "payload": {
+          "kind": "entity",
+          "id": "Europe",
+          "label": "Europe",
+          "type_candidate": "region"
+        }
+      },
+      {
+        "id": "event:food",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:food",
+        "source_event_id": "food",
+        "payload": {
+          "kind": "entity",
+          "id": "food",
+          "label": "food",
+          "type_candidate": "industry"
+        }
+      },
+      {
+        "id": "event:energy",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:energy",
+        "source_event_id": "energy",
+        "payload": {
+          "kind": "entity",
+          "id": "energy",
+          "label": "energy",
+          "type_candidate": "industry"
+        }
+      },
+      {
+        "id": "event:budget",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:budget",
+        "source_event_id": "budget",
+        "payload": {
+          "kind": "concept",
+          "id": "budget",
+          "label": "budget",
+          "concept_kind": "measure",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:region",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:region",
+        "source_event_id": "region",
+        "payload": {
+          "kind": "concept",
+          "id": "region",
+          "label": "region",
+          "concept_kind": "dimension",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:industry",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:industry",
+        "source_event_id": "industry",
+        "payload": {
+          "kind": "concept",
+          "id": "industry",
+          "label": "industry",
+          "concept_kind": "dimension",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:parent",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:parent",
+        "source_event_id": "parent",
+        "payload": {
+          "kind": "concept",
+          "id": "parent",
+          "label": "parent",
+          "concept_kind": "relation",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:hq",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:hq",
+        "source_event_id": "hq",
+        "payload": {
+          "kind": "concept",
+          "id": "hq",
+          "label": "hq",
+          "concept_kind": "relation",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:city",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:city",
+        "source_event_id": "city",
+        "payload": {
+          "kind": "concept",
+          "id": "city",
+          "label": "city",
+          "concept_kind": "relation",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:country",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:country",
+        "source_event_id": "country",
+        "payload": {
+          "kind": "concept",
+          "id": "country",
+          "label": "country",
+          "concept_kind": "relation",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:located_region",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:located_region",
+        "source_event_id": "located_region",
+        "payload": {
+          "kind": "concept",
+          "id": "located_region",
+          "label": "located_region",
+          "concept_kind": "relation",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:industry_of",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:industry_of",
+        "source_event_id": "industry_of",
+        "payload": {
+          "kind": "concept",
+          "id": "industry_of",
+          "label": "industry_of",
+          "concept_kind": "relation",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:budget:contract",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:budget:contract",
+        "source_event_id": "budget:contract",
+        "payload": {
+          "kind": "contract",
+          "id": "budget:contract",
+          "measure_id": "budget",
+          "grain": [
+            "organization",
+            "project",
+            "period"
+          ],
+          "unit": "EUR",
+          "aggregation": "SUM",
+          "temporal_rule": "valid_at",
+          "overlap_policy": "non_additive",
+          "version": 1,
+          "status": "confirmed",
+          "evidence_refs": [
+            "e:contract"
+          ]
+        }
+      },
+      {
+        "id": "event:budget:1",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:budget:1",
+        "source_event_id": "budget:1",
+        "payload": {
+          "kind": "concept_version",
+          "id": "budget:1",
+          "concept_id": "budget",
+          "version": 1,
+          "category": "measure",
+          "definition": "Annual project budget, no currency conversion",
+          "scope": "synthetic:annual-budget",
+          "unit": "EUR",
+          "grain": [
+            "organization",
+            "project",
+            "period"
+          ],
+          "aggregation": "SUM",
+          "value_kind": "scalar",
+          "evidence_refs": [
+            "e:contract"
+          ]
+        }
+      },
+      {
+        "id": "event:fact:acme",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:fact:acme",
+        "source_event_id": "fact:acme",
+        "payload": {
+          "kind": "fact",
+          "id": "fact:acme",
+          "contract_id": "budget:contract",
+          "grain_key": {
+            "organization": "acme",
+            "project": "P:acme",
+            "period": "2026"
+          },
+          "scope": "synthetic:annual-budget"
+        }
+      },
+      {
+        "id": "event:claim:acme",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:claim:acme",
+        "source_event_id": "claim:acme",
+        "payload": {
+          "kind": "claim",
+          "id": "claim:acme",
+          "fact_id": "fact:acme",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme"
+          },
+          "predicate_ref": "budget",
+          "value": "120000",
+          "unit": "EUR",
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:a"
+          ]
+        }
+      },
+      {
+        "id": "event:fact:globex",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:fact:globex",
+        "source_event_id": "fact:globex",
+        "payload": {
+          "kind": "fact",
+          "id": "fact:globex",
+          "contract_id": "budget:contract",
+          "grain_key": {
+            "organization": "globex",
+            "project": "P:globex",
+            "period": "2026"
+          },
+          "scope": "synthetic:annual-budget"
+        }
+      },
+      {
+        "id": "event:claim:globex",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:claim:globex",
+        "source_event_id": "claim:globex",
+        "payload": {
+          "kind": "claim",
+          "id": "claim:globex",
+          "fact_id": "fact:globex",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "globex"
+          },
+          "predicate_ref": "budget",
+          "value": "200000",
+          "unit": "EUR",
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:a"
+          ]
+        }
+      },
+      {
+        "id": "event:fact:opportunity",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:fact:opportunity",
+        "source_event_id": "fact:opportunity",
+        "payload": {
+          "kind": "fact",
+          "id": "fact:opportunity",
+          "contract_id": "budget:contract",
+          "grain_key": {
+            "organization": "unrelated",
+            "project": "P:opportunity",
+            "period": "2026"
+          },
+          "scope": "synthetic:annual-budget"
+        }
+      },
+      {
+        "id": "event:claim:opportunity",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:claim:opportunity",
+        "source_event_id": "claim:opportunity",
+        "payload": {
+          "kind": "claim",
+          "id": "claim:opportunity",
+          "fact_id": "fact:opportunity",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "unrelated"
+          },
+          "predicate_ref": "budget",
+          "value": "80000",
+          "unit": "EUR",
+          "modality": "hypothetical",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:a"
+          ]
+        }
+      },
+      {
+        "id": "event:support:alternate",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "tx:A",
+        "idempotency_key": "event:support:alternate",
+        "source_event_id": "support:alternate",
+        "payload": {
+          "kind": "support",
+          "id": "support:alternate",
+          "claim_id": "claim:acme",
+          "evidence_id": "e:alt"
+        }
+      }
+    ],
+    "B": [
+      {
+        "id": "event:e:b",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:e:b",
+        "source_event_id": "e:b",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:b",
+          "source_id": "synthetic:e:b",
+          "source_text": "Synthetic documented e:b",
+          "author_label": "Original author e:b",
+          "observed_at": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:identity:acme",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:identity:acme",
+        "source_event_id": "identity:acme",
+        "payload": {
+          "kind": "identity",
+          "id": "identity:acme",
+          "left": "acme",
+          "right": "acme-sl",
+          "relation": "same_as",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a:0",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a:0",
+        "source_event_id": "rel:a:0",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a:0",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme-sl"
+          },
+          "predicate_ref": "parent",
+          "object_ref": {
+            "kind": "entity",
+            "id": "parent:a"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a:1",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a:1",
+        "source_event_id": "rel:a:1",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a:1",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "parent:a"
+          },
+          "predicate_ref": "hq",
+          "object_ref": {
+            "kind": "entity",
+            "id": "hq:a"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a:2",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a:2",
+        "source_event_id": "rel:a:2",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a:2",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "hq:a"
+          },
+          "predicate_ref": "city",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Madrid"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a:3",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a:3",
+        "source_event_id": "rel:a:3",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a:3",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "Madrid"
+          },
+          "predicate_ref": "country",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Spain"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a:4",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a:4",
+        "source_event_id": "rel:a:4",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a:4",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "Spain"
+          },
+          "predicate_ref": "located_region",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Europe"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a2:0",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a2:0",
+        "source_event_id": "rel:a2:0",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a2:0",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme-sl"
+          },
+          "predicate_ref": "parent",
+          "object_ref": {
+            "kind": "entity",
+            "id": "parent:a2"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a2:1",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a2:1",
+        "source_event_id": "rel:a2:1",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a2:1",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "parent:a2"
+          },
+          "predicate_ref": "hq",
+          "object_ref": {
+            "kind": "entity",
+            "id": "hq:a"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a2:2",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a2:2",
+        "source_event_id": "rel:a2:2",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a2:2",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "hq:a"
+          },
+          "predicate_ref": "city",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Madrid"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a2:3",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a2:3",
+        "source_event_id": "rel:a2:3",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a2:3",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "Madrid"
+          },
+          "predicate_ref": "country",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Spain"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:a2:4",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:a2:4",
+        "source_event_id": "rel:a2:4",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:a2:4",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "Spain"
+          },
+          "predicate_ref": "located_region",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Europe"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:g:0",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:g:0",
+        "source_event_id": "rel:g:0",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:g:0",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "globex"
+          },
+          "predicate_ref": "parent",
+          "object_ref": {
+            "kind": "entity",
+            "id": "parent:g"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:g:1",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:g:1",
+        "source_event_id": "rel:g:1",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:g:1",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "parent:g"
+          },
+          "predicate_ref": "hq",
+          "object_ref": {
+            "kind": "entity",
+            "id": "hq:g"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:g:2",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:g:2",
+        "source_event_id": "rel:g:2",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:g:2",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "hq:g"
+          },
+          "predicate_ref": "city",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Paris"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:g:3",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:g:3",
+        "source_event_id": "rel:g:3",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:g:3",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "Paris"
+          },
+          "predicate_ref": "country",
+          "object_ref": {
+            "kind": "entity",
+            "id": "France"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:rel:g:4",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:rel:g:4",
+        "source_event_id": "rel:g:4",
+        "payload": {
+          "kind": "relation",
+          "id": "rel:g:4",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "France"
+          },
+          "predicate_ref": "located_region",
+          "object_ref": {
+            "kind": "entity",
+            "id": "Europe"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:region:meaning:1",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:region:meaning:1",
+        "source_event_id": "region:meaning:1",
+        "payload": {
+          "kind": "concept_version",
+          "id": "region:meaning:1",
+          "concept_id": "region",
+          "version": 1,
+          "previous_id": null,
+          "category": "dimension",
+          "definition": "Explicit region definition version 1",
+          "scope": "synthetic:region",
+          "grain": [
+            "organization",
+            "project",
+            "period"
+          ],
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:region:definition:1",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:region:definition:1",
+        "source_event_id": "region:definition:1",
+        "payload": {
+          "kind": "definition",
+          "id": "region:definition:1",
+          "family_id": "region:dimension",
+          "version": 1,
+          "previous_id": null,
+          "definition_kind": "dimension",
+          "concept_version_id": "region:meaning:1",
+          "predicate_ref": "region",
+          "relation_path": [
+            {
+              "predicate_ref": "parent",
+              "direction": "forward",
+              "domain": "organization",
+              "range": "organization"
+            },
+            {
+              "predicate_ref": "hq",
+              "direction": "forward",
+              "domain": "organization",
+              "range": "office"
+            },
+            {
+              "predicate_ref": "city",
+              "direction": "forward",
+              "domain": "office",
+              "range": "city"
+            },
+            {
+              "predicate_ref": "country",
+              "direction": "forward",
+              "domain": "city",
+              "range": "country"
+            },
+            {
+              "predicate_ref": "located_region",
+              "direction": "forward",
+              "domain": "country",
+              "range": "region"
+            }
+          ],
+          "support_fact_ids": [
+            "fact:acme",
+            "fact:globex",
+            "fact:opportunity"
+          ],
+          "source_checkpoint_id": "event:rel:g:4",
+          "valid_at": "2026-02-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:approve:region:1",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "tx:B",
+        "idempotency_key": "event:approve:region:1",
+        "source_event_id": "approve:region:1",
+        "payload": {
+          "kind": "definition_decision",
+          "id": "approve:region:1",
+          "definition_id": "region:definition:1",
+          "state": "accepted",
+          "supersedes": null,
+          "rationale": "Explicit synthetic analytical path approval, not economic truth",
+          "evidence_refs": [
+            "e:b"
+          ]
+        },
+        "writer": {
+          "id": "reviewer",
+          "type": "human"
+        }
+      }
+    ],
+    "C": [
+      {
+        "id": "event:e:c",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "tx:C",
+        "idempotency_key": "event:e:c",
+        "source_event_id": "e:c",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:c",
+          "source_id": "synthetic:e:c",
+          "source_text": "Synthetic documented e:c",
+          "author_label": "Original author e:c",
+          "observed_at": "2026-01-03T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:industry:a",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "tx:C",
+        "idempotency_key": "event:industry:a",
+        "source_event_id": "industry:a",
+        "payload": {
+          "kind": "relation",
+          "id": "industry:a",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme-sl"
+          },
+          "predicate_ref": "industry_of",
+          "object_ref": {
+            "kind": "entity",
+            "id": "food"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:c"
+          ]
+        }
+      },
+      {
+        "id": "event:industry:g",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "tx:C",
+        "idempotency_key": "event:industry:g",
+        "source_event_id": "industry:g",
+        "payload": {
+          "kind": "relation",
+          "id": "industry:g",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "globex"
+          },
+          "predicate_ref": "industry_of",
+          "object_ref": {
+            "kind": "entity",
+            "id": "energy"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:c"
+          ]
+        }
+      },
+      {
+        "id": "event:industry:meaning:1",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "tx:C",
+        "idempotency_key": "event:industry:meaning:1",
+        "source_event_id": "industry:meaning:1",
+        "payload": {
+          "kind": "concept_version",
+          "id": "industry:meaning:1",
+          "concept_id": "industry",
+          "version": 1,
+          "previous_id": null,
+          "category": "dimension",
+          "definition": "Explicit industry definition version 1",
+          "scope": "synthetic:industry",
+          "grain": [
+            "organization",
+            "project",
+            "period"
+          ],
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:industry:definition:1",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "tx:C",
+        "idempotency_key": "event:industry:definition:1",
+        "source_event_id": "industry:definition:1",
+        "payload": {
+          "kind": "definition",
+          "id": "industry:definition:1",
+          "family_id": "industry:dimension",
+          "version": 1,
+          "previous_id": null,
+          "definition_kind": "dimension",
+          "concept_version_id": "industry:meaning:1",
+          "predicate_ref": "industry",
+          "relation_path": [
+            {
+              "predicate_ref": "industry_of",
+              "direction": "forward",
+              "domain": "organization",
+              "range": "industry"
+            }
+          ],
+          "support_fact_ids": [
+            "fact:acme",
+            "fact:globex",
+            "fact:opportunity"
+          ],
+          "source_checkpoint_id": "event:industry:g",
+          "valid_at": "2026-02-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b",
+            "e:c"
+          ]
+        }
+      },
+      {
+        "id": "event:approve:industry:1",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "tx:C",
+        "idempotency_key": "event:approve:industry:1",
+        "source_event_id": "approve:industry:1",
+        "payload": {
+          "kind": "definition_decision",
+          "id": "approve:industry:1",
+          "definition_id": "industry:definition:1",
+          "state": "accepted",
+          "supersedes": null,
+          "rationale": "Explicit synthetic analytical path approval, not economic truth",
+          "evidence_refs": [
+            "e:b"
+          ]
+        },
+        "writer": {
+          "id": "reviewer",
+          "type": "human"
+        }
+      }
+    ],
+    "C2": [
+      {
+        "id": "event:industry:meaning:2",
+        "recorded_at": "2026-01-04T00:00:00Z",
+        "transaction_id": "tx:C2",
+        "idempotency_key": "event:industry:meaning:2",
+        "source_event_id": "industry:meaning:2",
+        "payload": {
+          "kind": "concept_version",
+          "id": "industry:meaning:2",
+          "concept_id": "industry",
+          "version": 2,
+          "previous_id": "industry:meaning:1",
+          "category": "dimension",
+          "definition": "Explicit industry definition version 2",
+          "scope": "synthetic:industry",
+          "grain": [
+            "organization",
+            "project",
+            "period"
+          ],
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      },
+      {
+        "id": "event:industry:definition:2",
+        "recorded_at": "2026-01-04T00:00:00Z",
+        "transaction_id": "tx:C2",
+        "idempotency_key": "event:industry:definition:2",
+        "source_event_id": "industry:definition:2",
+        "payload": {
+          "kind": "definition",
+          "id": "industry:definition:2",
+          "family_id": "industry:dimension",
+          "version": 2,
+          "previous_id": "industry:definition:1",
+          "definition_kind": "dimension",
+          "concept_version_id": "industry:meaning:2",
+          "predicate_ref": "industry",
+          "relation_path": [
+            {
+              "predicate_ref": "industry_of",
+              "direction": "forward",
+              "domain": "organization",
+              "range": "industry"
+            }
+          ],
+          "support_fact_ids": [
+            "fact:acme",
+            "fact:globex",
+            "fact:opportunity"
+          ],
+          "source_checkpoint_id": "event:industry:g",
+          "valid_at": "2026-02-01T00:00:00Z",
+          "evidence_refs": [
+            "e:b",
+            "e:c"
+          ]
+        }
+      },
+      {
+        "id": "event:approve:industry:2",
+        "recorded_at": "2026-01-04T00:00:00Z",
+        "transaction_id": "tx:C2",
+        "idempotency_key": "event:approve:industry:2",
+        "source_event_id": "approve:industry:2",
+        "payload": {
+          "kind": "definition_decision",
+          "id": "approve:industry:2",
+          "definition_id": "industry:definition:2",
+          "state": "accepted",
+          "supersedes": "industry:definition:1",
+          "rationale": "Explicit synthetic analytical path approval, not economic truth",
+          "evidence_refs": [
+            "e:b"
+          ]
+        },
+        "writer": {
+          "id": "reviewer",
+          "type": "human"
+        }
+      }
+    ],
+    "D": [
+      {
+        "id": "event:e:d",
+        "recorded_at": "2026-01-05T00:00:00Z",
+        "transaction_id": "tx:D",
+        "idempotency_key": "event:e:d",
+        "source_event_id": "e:d",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:d",
+          "source_id": "synthetic:e:d",
+          "source_text": "Synthetic documented e:d",
+          "author_label": "Original author e:d",
+          "observed_at": "2026-01-05T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:claim:conflict",
+        "recorded_at": "2026-01-05T00:00:00Z",
+        "transaction_id": "tx:D",
+        "idempotency_key": "event:claim:conflict",
+        "source_event_id": "claim:conflict",
+        "payload": {
+          "kind": "claim",
+          "id": "claim:conflict",
+          "fact_id": "fact:acme",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme"
+          },
+          "predicate_ref": "budget",
+          "value": "150000",
+          "unit": "EUR",
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:d"
+          ]
+        }
+      }
+    ],
+    "undo": [
+      {
+        "id": "event:undo:acme",
+        "recorded_at": "2026-01-06T00:00:00Z",
+        "transaction_id": "tx:undo",
+        "idempotency_key": "event:undo:acme",
+        "source_event_id": "undo:acme",
+        "payload": {
+          "kind": "retraction",
+          "id": "undo:acme",
+          "target_kind": "identity",
+          "target_id": "identity:acme",
+          "evidence_refs": [
+            "e:b"
+          ]
+        },
+        "writer": {
+          "id": "reviewer",
+          "type": "human"
+        }
+      }
+    ]
+  }
+}

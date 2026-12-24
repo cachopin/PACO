@@ -1,0 +1,48 @@
+{
+  "synthetic_100k_simple": {
+    "median_ingest_s": 17.46607710000535,
+    "median_third_warm_s": 0.2180530999903567
+  },
+  "synthetic_100k_graph": {
+    "median_ingest_s": 20.31742609999492,
+    "median_third_warm_s": 0.2405261999956565
+  },
+  "slack": {
+    "processed": 100,
+    "failed": 0,
+    "completed_without_atoms": 87,
+    "committed_atoms": 0
+  },
+  "enron": {
+    "processed": 100,
+    "failed": 42,
+    "completed_without_atoms": 41,
+    "committed_atoms": 0
+  },
+  "bdns": {
+    "total": "30895172.18",
+    "history": "21730921.41",
+    "verified_facts": 200
+  },
+  "retest_old": {
+    "calls": 24,
+    "errors": 10,
+    "exact": 1,
+    "anchors": 17,
+    "seconds": 341.1717268000066
+  },
+  "retest_short": {
+    "calls": 24,
+    "errors": 0,
+    "exact": 7,
+    "anchors": 17,
+    "seconds": 119.94096120003087
+  },
+  "retest_context": {
+    "calls": 24,
+    "errors": 0,
+    "exact": 9,
+    "anchors": 17,
+    "seconds": 183.4415240999806
+  }
+}

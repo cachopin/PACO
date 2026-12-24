@@ -1,0 +1,76 @@
+[
+  {
+    "id": "event:evidence:identity",
+    "recorded_at": "2026-01-03T00:00:00Z",
+    "transaction_id": "synthetic:identity",
+    "payload": {
+      "kind": "evidence",
+      "id": "evidence:identity",
+      "source_id": "synthetic:human-identity-review",
+      "source_text": "Synthetic review: ACME and ACME SL name the same organization; ACME Technologies is distinct.",
+      "observed_at": "2026-01-03T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:entity:acme-sl",
+    "recorded_at": "2026-01-03T00:00:00Z",
+    "transaction_id": "synthetic:identity",
+    "payload": {
+      "kind": "entity",
+      "id": "entity:acme-sl",
+      "label": "ACME SL"
+    }
+  },
+  {
+    "id": "event:entity:acronym",
+    "recorded_at": "2026-01-03T00:00:00Z",
+    "transaction_id": "synthetic:identity",
+    "payload": {
+      "kind": "entity",
+      "id": "entity:acronym",
+      "label": "Asociación Cárnica Matanza Enterprises"
+    }
+  },
+  {
+    "id": "event:entity:tech",
+    "recorded_at": "2026-01-03T00:00:00Z",
+    "transaction_id": "synthetic:identity",
+    "payload": {
+      "kind": "entity",
+      "id": "entity:tech",
+      "label": "ACME Technologies"
+    }
+  },
+  {
+    "id": "event:identifier:acme",
+    "recorded_at": "2026-01-03T00:00:00Z",
+    "transaction_id": "synthetic:identity",
+    "payload": {
+      "kind": "identifier",
+      "id": "identifier:acme",
+      "entity_id": "entity:acme",
+      "namespace": "synthetic:company-registry",
+      "value": "COMPANY-001",
+      "verified": true,
+      "evidence_refs": [
+        "evidence:identity"
+      ]
+    }
+  },
+  {
+    "id": "event:identifier:tech",
+    "recorded_at": "2026-01-03T00:00:00Z",
+    "transaction_id": "synthetic:identity",
+    "payload": {
+      "kind": "identifier",
+      "id": "identifier:tech",
+      "entity_id": "entity:tech",
+      "namespace": "synthetic:company-registry",
+      "value": "COMPANY-999",
+      "verified": true,
+      "evidence_refs": [
+        "evidence:identity"
+      ]
+    }
+  }
+]

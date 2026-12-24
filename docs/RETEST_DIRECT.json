@@ -1,0 +1,35 @@
+[
+  {
+    "seconds": 12.797074699992663,
+    "input": 216,
+    "output": 109,
+    "load": 2.1553870999923674,
+    "peak_bytes": 5101760512,
+    "rows": 4,
+    "total": "528393.84",
+    "correct": true,
+    "grounded": 3
+  },
+  {
+    "seconds": 10.317607499993755,
+    "input": 216,
+    "output": 105,
+    "load": 2.1553870999923674,
+    "peak_bytes": 5157670912,
+    "rows": 4,
+    "total": "528393.84",
+    "correct": true,
+    "grounded": 3
+  },
+  {
+    "seconds": 10.320182900002692,
+    "input": 216,
+    "output": 105,
+    "load": 2.1553870999923674,
+    "peak_bytes": 5159735296,
+    "rows": 4,
+    "total": "528393.84",
+    "correct": true,
+    "grounded": 3
+  }
+]

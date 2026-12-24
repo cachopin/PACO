@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="484" viewBox="0 0 1200 484" role="img"><title>Two names, one disputed budget</title><rect width="1200" height="484" fill="#0b1522"/>
+<text x="44" y="44" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">PACO   /   02     SELECTED LEDGER EDGES · SYNTHETIC FIXTURE</text>
+<text x="44" y="99" font-family="Arial,Helvetica,sans-serif" font-size="38" fill="#f3f6fa" font-weight="700">Two names, one disputed budget</text>
+<path d="M44 124 L1156 124" stroke="#304359" stroke-width="2"/>
+<path d="M286 194 L434 194" stroke="#48677a" stroke-width="2"/>
+<path d="M686 194 L820 194" stroke="#48677a" stroke-width="2"/>
+<path d="M686 194 L820 307" stroke="#48677a" stroke-width="2"/>
+<rect x="44" y="153" width="242" height="84" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="64" y="187" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">acme</text>
+<text x="64" y="219" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Original entity</text>
+<rect x="44" y="266" width="242" height="84" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="64" y="300" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">acme-sl</text>
+<text x="64" y="332" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Second entity</text>
+<path d="M73 237 L73 266" stroke="#68edcc" stroke-width="3"/>
+<text x="44" y="388" font-family="Consolas,monospace" font-size="21" fill="#68edcc" font-weight="500">same_as  ·  e:b</text>
+<rect x="434" y="153" width="252" height="84" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="454" y="187" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#f3f6fa" font-weight="700">fact:acme</text>
+<text x="454" y="219" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Annual budget</text>
+<rect x="820" y="153" width="336" height="84" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="840" y="187" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">EUR 120,000</text>
+<text x="840" y="219" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Claim A   /   e:a, e:alt</text>
+<rect x="820" y="266" width="336" height="84" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="840" y="300" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#ffc580" font-weight="700">EUR 150,000</text>
+<text x="840" y="332" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Competing claim D   /   e:d</text>
+<text x="44" y="448" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#f3f6fa" font-weight="600">Alternative values for one fact    →    EUR 120,000–150,000</text>
+</svg>

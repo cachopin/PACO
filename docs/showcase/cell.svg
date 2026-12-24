@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img"><title>One budget, three dimensions</title><rect width="1200" height="410" fill="#0b1522"/>
+<text x="44" y="44" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">PACO   /   01     CONCEPTUAL CELL · SYNTHETIC FIXTURE</text>
+<text x="44" y="99" font-family="Arial,Helvetica,sans-serif" font-size="38" fill="#f3f6fa" font-weight="700">One budget, three dimensions</text>
+<path d="M44 124 L1156 124" stroke="#304359" stroke-width="2"/>
+<rect x="44" y="157" width="300" height="91" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="64" y="191" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">Organization</text>
+<text x="64" y="223" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">acme</text>
+<rect x="44" y="263" width="300" height="91" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="64" y="297" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">Project  /  Period</text>
+<text x="64" y="329" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">P:acme   /   2026</text>
+<path d="M344 202 L401 202" stroke="#304359" stroke-width="2"/>
+<path d="M344 308 L401 308" stroke="#304359" stroke-width="2"/>
+<path d="M401 202 L401 308" stroke="#304359" stroke-width="2"/>
+<path d="M401 255 L453 255" stroke="#68edcc" stroke-width="2"/>
+<path d="M444 248 L453 255" stroke="#68edcc" stroke-width="2"/>
+<path d="M444 262 L453 255" stroke="#68edcc" stroke-width="2"/>
+<rect x="453" y="206" width="305" height="98" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="473" y="240" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#f3f6fa" font-weight="700">fact:acme</text>
+<text x="473" y="272" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Budget  ·  EUR 120,000</text>
+<path d="M758 255 L846 255" stroke="#68edcc" stroke-width="2"/>
+<path d="M837 248 L846 255" stroke="#68edcc" stroke-width="2"/>
+<path d="M837 262 L846 255" stroke="#68edcc" stroke-width="2"/>
+<rect x="846" y="206" width="310" height="98" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="866" y="240" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#ffc580" font-weight="700">Evidence</text>
+<text x="866" y="272" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">e:a   OR   e:alt</text>
+<text x="44" y="388" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#abc1d4" font-weight="400">One economic fact. Both sources support the same amount.</text>
+</svg>

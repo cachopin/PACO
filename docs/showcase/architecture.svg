@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="529" viewBox="0 0 1200 529" role="img"><title>How knowledge reaches a calculation</title><rect width="1200" height="529" fill="#0b1522"/>
+<text x="44" y="44" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">PACO   /   04     ARCHITECTURE · SERVICE MODE</text>
+<text x="44" y="99" font-family="Arial,Helvetica,sans-serif" font-size="38" fill="#f3f6fa" font-weight="700">How knowledge reaches a calculation</text>
+<path d="M44 124 L1156 124" stroke="#304359" stroke-width="2"/>
+<rect x="44" y="158" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="64" y="192" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#ffc580" font-weight="700">Source text</text>
+<text x="64" y="224" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Untrusted evidence</text>
+<rect x="448" y="158" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="468" y="192" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#ffc580" font-weight="700">Local inference</text>
+<text x="468" y="224" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Optional worker process</text>
+<rect x="852" y="158" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="872" y="192" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#ffc580" font-weight="700">Proposal review</text>
+<text x="872" y="224" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Validate and approve</text>
+<path d="M348 202 L448 202" stroke="#ffc580" stroke-width="2"/>
+<path d="M439 195 L448 202" stroke="#ffc580" stroke-width="2"/>
+<path d="M439 209 L448 202" stroke="#ffc580" stroke-width="2"/>
+<path d="M752 202 L852 202" stroke="#ffc580" stroke-width="2"/>
+<path d="M843 195 L852 202" stroke="#ffc580" stroke-width="2"/>
+<path d="M843 209 L852 202" stroke="#ffc580" stroke-width="2"/>
+<rect x="44" y="283" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="64" y="317" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">SDK  /  MCP</text>
+<text x="64" y="349" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Structured contributions</text>
+<rect x="448" y="283" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="468" y="317" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">KnowledgeService</text>
+<text x="468" y="349" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Single database owner</text>
+<rect x="852" y="283" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="872" y="317" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#68edcc" font-weight="700">DuckDB ledger</text>
+<text x="872" y="349" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Append-only history</text>
+<path d="M348 327 L448 327" stroke="#68edcc" stroke-width="2"/>
+<path d="M439 320 L448 327" stroke="#68edcc" stroke-width="2"/>
+<path d="M439 334 L448 327" stroke="#68edcc" stroke-width="2"/>
+<path d="M752 327 L852 327" stroke="#68edcc" stroke-width="2"/>
+<path d="M843 320 L852 327" stroke="#68edcc" stroke-width="2"/>
+<path d="M843 334 L852 327" stroke="#68edcc" stroke-width="2"/>
+<rect x="44" y="408" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="64" y="442" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#8cbaff" font-weight="700">Agent  /  Playground</text>
+<text x="64" y="474" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Typed query</text>
+<rect x="448" y="408" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="468" y="442" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#8cbaff" font-weight="700">Compute engine</text>
+<text x="468" y="474" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Snapshot and operators</text>
+<rect x="852" y="408" width="304" height="88" rx="12" fill="#122335" stroke="#304359" stroke-width="2"/>
+<text x="872" y="442" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#8cbaff" font-weight="700">Result  +  trace</text>
+<text x="872" y="474" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#f3f6fa" font-weight="400">Bounds and evidence</text>
+<path d="M348 452 L448 452" stroke="#8cbaff" stroke-width="2"/>
+<path d="M439 445 L448 452" stroke="#8cbaff" stroke-width="2"/>
+<path d="M439 459 L448 452" stroke="#8cbaff" stroke-width="2"/>
+<path d="M752 452 L852 452" stroke="#8cbaff" stroke-width="2"/>
+<path d="M843 445 L852 452" stroke="#8cbaff" stroke-width="2"/>
+<path d="M843 459 L852 452" stroke="#8cbaff" stroke-width="2"/>
+<path d="M1004 246 L1004 263" stroke="#ffc580" stroke-width="2"/>
+<path d="M1004 263 L600 263" stroke="#ffc580" stroke-width="2"/>
+<path d="M600 263 L600 283" stroke="#ffc580" stroke-width="2"/>
+<path d="M600 371 L600 408" stroke="#68edcc" stroke-width="3"/>
+</svg>

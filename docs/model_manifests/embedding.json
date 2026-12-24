@@ -1,0 +1,27 @@
+{
+  "repository": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "license": "apache-2.0",
+  "files": {
+    "model_quint8_avx2.onnx": {
+      "sha256": "98a01d88b7de996cdea58c32ca71208c09968d143798814b2ea09d3439dc334f",
+      "bytes": 118453870,
+      "source_path": "onnx/model_quint8_avx2.onnx"
+    },
+    "tokenizer.json": {
+      "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+      "bytes": 9081518,
+      "source_path": "tokenizer.json"
+    },
+    "config.json": {
+      "sha256": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+      "bytes": 645,
+      "source_path": "config.json"
+    },
+    "README.md": {
+      "sha256": "1e98ea05b0de579fcaad3d625b62ea55647142ed674d5f5ebf1440e4bbbb6f23",
+      "bytes": 3888,
+      "source_path": "README.md"
+    }
+  }
+}

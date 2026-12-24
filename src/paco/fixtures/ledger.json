@@ -1,0 +1,295 @@
+[
+  {
+    "id": "event:evidence:budget",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "evidence",
+      "id": "evidence:budget",
+      "source_id": "synthetic:message:1",
+      "source_text": "ACME tiene EUR 100000 de presupuesto de sostenibilidad para 2026.",
+      "observed_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:mention:acme",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "mention",
+      "id": "mention:acme",
+      "evidence_id": "evidence:budget",
+      "text": "ACME",
+      "span": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "event:entity:acme",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "entity",
+      "id": "entity:acme",
+      "label": "ACME"
+    }
+  },
+  {
+    "id": "event:measure:budget",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "concept",
+      "id": "measure:budget",
+      "label": "Sustainability budget",
+      "concept_kind": "measure"
+    }
+  },
+  {
+    "id": "event:contract:budget",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "contract",
+      "id": "contract:budget",
+      "measure_id": "measure:budget",
+      "unit": "EUR",
+      "grain": [
+        "organization",
+        "project",
+        "period"
+      ],
+      "aggregation": "SUM",
+      "temporal_rule": "valid_at",
+      "overlap_policy": "non_additive",
+      "version": 1,
+      "status": "confirmed",
+      "evidence_refs": [
+        "evidence:budget"
+      ]
+    }
+  },
+  {
+    "id": "event:fact:budget",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "fact",
+      "id": "fact:budget",
+      "contract_id": "contract:budget",
+      "grain_key": {
+        "organization": "entity:acme",
+        "project": "sustainability",
+        "period": "2026"
+      },
+      "scope": "ACME sustainability program annual 2026 budget"
+    }
+  },
+  {
+    "id": "event:claim:100k",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "claim",
+      "id": "claim:100k",
+      "subject_ref": {
+        "kind": "entity",
+        "id": "entity:acme"
+      },
+      "predicate_ref": "measure:budget",
+      "fact_id": "fact:budget",
+      "value": "100000.00",
+      "unit": "EUR",
+      "modality": "asserted",
+      "evidence_refs": [
+        "evidence:budget"
+      ],
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_to": "2027-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:evidence:alternative",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "evidence",
+      "id": "evidence:alternative",
+      "source_id": "synthetic:message:independent",
+      "source_text": "The 2026 ACME sustainability budget is EUR 100000.",
+      "observed_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:support:alternative",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "support",
+      "id": "support:alternative",
+      "claim_id": "claim:100k",
+      "evidence_id": "evidence:alternative"
+    }
+  },
+  {
+    "id": "event:evidence:location",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "evidence",
+      "id": "evidence:location",
+      "source_id": "synthetic:message:location",
+      "source_text": "ACME is located in Madrid.",
+      "observed_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:entity:madrid",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "entity",
+      "id": "entity:madrid",
+      "label": "Madrid"
+    }
+  },
+  {
+    "id": "event:relation:located-in",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "concept",
+      "id": "relation:located-in",
+      "label": "Located in",
+      "concept_kind": "relation"
+    }
+  },
+  {
+    "id": "event:location:acme",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "relation",
+      "id": "location:acme",
+      "subject_ref": {
+        "kind": "entity",
+        "id": "entity:acme"
+      },
+      "predicate_ref": "relation:located-in",
+      "object_ref": {
+        "kind": "entity",
+        "id": "entity:madrid"
+      },
+      "modality": "asserted",
+      "evidence_refs": [
+        "evidence:location"
+      ],
+      "valid_from": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:evidence:hypothesis",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "evidence",
+      "id": "evidence:hypothesis",
+      "source_id": "synthetic:message:hypothesis",
+      "source_text": "ACME might have a separate EUR 80000 budget for another project.",
+      "observed_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:fact:hypothesis",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "fact",
+      "id": "fact:hypothesis",
+      "contract_id": "contract:budget",
+      "grain_key": {
+        "organization": "entity:acme",
+        "project": "other-project",
+        "period": "2026"
+      },
+      "scope": "Separate hypothetical 2026 project budget"
+    }
+  },
+  {
+    "id": "event:claim:80k",
+    "recorded_at": "2026-01-01T00:00:00Z",
+    "transaction_id": "example:2026-01-01",
+    "payload": {
+      "kind": "claim",
+      "id": "claim:80k",
+      "subject_ref": {
+        "kind": "entity",
+        "id": "entity:acme"
+      },
+      "predicate_ref": "measure:budget",
+      "fact_id": "fact:hypothesis",
+      "value": "80000.00",
+      "unit": "EUR",
+      "modality": "hypothetical",
+      "evidence_refs": [
+        "evidence:hypothesis"
+      ],
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_to": "2027-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:evidence:correction",
+    "recorded_at": "2026-01-02T00:00:00Z",
+    "transaction_id": "example:2026-01-02",
+    "payload": {
+      "kind": "evidence",
+      "id": "evidence:correction",
+      "source_id": "synthetic:message:2",
+      "source_text": "Correction: the same 2026 ACME sustainability budget is EUR 120000.",
+      "observed_at": "2026-01-02T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:claim:120k",
+    "recorded_at": "2026-01-02T00:00:00Z",
+    "transaction_id": "example:2026-01-02",
+    "payload": {
+      "kind": "claim",
+      "id": "claim:120k",
+      "subject_ref": {
+        "kind": "entity",
+        "id": "entity:acme"
+      },
+      "predicate_ref": "measure:budget",
+      "fact_id": "fact:budget",
+      "value": "120000.00",
+      "unit": "EUR",
+      "modality": "asserted",
+      "evidence_refs": [
+        "evidence:correction"
+      ],
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_to": "2027-01-01T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:revision:budget",
+    "recorded_at": "2026-01-02T00:00:00Z",
+    "transaction_id": "example:2026-01-02",
+    "payload": {
+      "kind": "revision",
+      "id": "revision:budget",
+      "fact_id": "fact:budget",
+      "supersedes": [
+        "claim:100k"
+      ],
+      "replacement_id": "claim:120k",
+      "evidence_refs": [
+        "evidence:correction"
+      ]
+    }
+  }
+]

@@ -1,0 +1,276 @@
+{
+  "python": "3.11.15 (main, Jun 23 2026, 15:20:37) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "trials": [
+    {
+      "facts": 1000,
+      "graph": false,
+      "sizes": {
+        "events": 2006,
+        "facts": 1000,
+        "entity": 1,
+        "identity": 0,
+        "relation": 0,
+        "claim": 1000,
+        "revision": 0
+      },
+      "ingestion_seconds": 0.1550375999941025,
+      "direct_cold_seconds": 1.980930099991383,
+      "direct_warm_seconds": [
+        0.0034482000046409667,
+        0.002965099993161857,
+        0.002958900004159659
+      ],
+      "mcp": {
+        "startup_seconds": 1.8536688000021968,
+        "cold_seconds": 1.5209535000030883,
+        "warm_seconds": [
+          0.06949300000269432,
+          0.06449370000336785,
+          0.06582809999235906
+        ],
+        "engine_seconds": [
+          1.4303302000043914,
+          0.0035703999892575666,
+          0.00357139999687206,
+          0.0032964999991236255
+        ],
+        "structured_bytes": 4174,
+        "warm_overhead_seconds": [
+          0.06592260001343675,
+          0.06092230000649579,
+          0.06253159999323543
+        ]
+      },
+      "direct_warm_median": 0.002965099993161857,
+      "mcp_warm_median": 0.06582809999235906,
+      "independent_oracle": "all totals and bucket bounds passed",
+      "note": "Direct ingestion seeds persisted DB; MCP opens only after direct owner closes. Cold query excludes dataset generation; MCP startup includes reopen/imports. Warm calls reuse prepared inputs and execute real sparse contractions."
+    },
+    {
+      "facts": 10000,
+      "graph": false,
+      "sizes": {
+        "events": 20006,
+        "facts": 10000,
+        "entity": 1,
+        "identity": 0,
+        "relation": 0,
+        "claim": 10000,
+        "revision": 0
+      },
+      "ingestion_seconds": 1.7075095999898622,
+      "direct_cold_seconds": 2.775288200005889,
+      "direct_warm_seconds": [
+        0.022586799997952767,
+        0.021937900004559197,
+        0.021928100002696738
+      ],
+      "mcp": {
+        "startup_seconds": 1.8007840999925975,
+        "cold_seconds": 2.715083400005824,
+        "warm_seconds": [
+          0.08417640000698157,
+          0.08525399999052752,
+          0.08420500000647735
+        ],
+        "engine_seconds": [
+          2.625380400000722,
+          0.02318879999802448,
+          0.02238029999716673,
+          0.022463200002675876
+        ],
+        "structured_bytes": 4184,
+        "warm_overhead_seconds": [
+          0.06098760000895709,
+          0.06287369999336079,
+          0.06174180000380147
+        ]
+      },
+      "direct_warm_median": 0.021937900004559197,
+      "mcp_warm_median": 0.08420500000647735,
+      "independent_oracle": "all totals and bucket bounds passed",
+      "note": "Direct ingestion seeds persisted DB; MCP opens only after direct owner closes. Cold query excludes dataset generation; MCP startup includes reopen/imports. Warm calls reuse prepared inputs and execute real sparse contractions."
+    },
+    {
+      "facts": 100000,
+      "graph": false,
+      "sizes": {
+        "events": 200006,
+        "facts": 100000,
+        "entity": 1,
+        "identity": 0,
+        "relation": 0,
+        "claim": 100000,
+        "revision": 0
+      },
+      "ingestion_seconds": 19.058307300001616,
+      "direct_cold_seconds": 11.970569400000386,
+      "direct_warm_seconds": [
+        0.21968959999503568,
+        0.21925690000352915,
+        0.2179169000010006
+      ],
+      "mcp": {
+        "startup_seconds": 1.8468123000056949,
+        "cold_seconds": 17.252753199994913,
+        "warm_seconds": [
+          0.28790579999622423,
+          0.28560460000880994,
+          0.28917279999586754
+        ],
+        "engine_seconds": [
+          17.164485499990406,
+          0.22555339999962598,
+          0.22227050000219606,
+          0.22578319998865481
+        ],
+        "structured_bytes": 4192,
+        "warm_overhead_seconds": [
+          0.06235239999659825,
+          0.06333410000661388,
+          0.06338960000721272
+        ]
+      },
+      "direct_warm_median": 0.21925690000352915,
+      "mcp_warm_median": 0.28790579999622423,
+      "independent_oracle": "all totals and bucket bounds passed",
+      "note": "Direct ingestion seeds persisted DB; MCP opens only after direct owner closes. Cold query excludes dataset generation; MCP startup includes reopen/imports. Warm calls reuse prepared inputs and execute real sparse contractions."
+    },
+    {
+      "facts": 1000,
+      "graph": true,
+      "sizes": {
+        "events": 3020,
+        "facts": 1000,
+        "entity": 439,
+        "identity": 100,
+        "relation": 417,
+        "claim": 1030,
+        "revision": 20
+      },
+      "ingestion_seconds": 0.3790115000010701,
+      "direct_cold_seconds": 2.027369899995392,
+      "direct_warm_seconds": [
+        0.003327099999296479,
+        0.0037998000043444335,
+        0.003223499996238388
+      ],
+      "mcp": {
+        "startup_seconds": 1.8152740999939851,
+        "cold_seconds": 1.6310639000002993,
+        "warm_seconds": [
+          0.06890130000829231,
+          0.06626940000569448,
+          0.06803610001225024
+        ],
+        "engine_seconds": [
+          1.5380960999900708,
+          0.0043406999902799726,
+          0.00375220000569243,
+          0.00394110000343062
+        ],
+        "structured_bytes": 14278,
+        "warm_overhead_seconds": [
+          0.06456060001801234,
+          0.06251720000000205,
+          0.06409500000881962
+        ]
+      },
+      "direct_warm_median": 0.003327099999296479,
+      "mcp_warm_median": 0.06803610001225024,
+      "independent_oracle": "all totals and bucket bounds passed",
+      "note": "Direct ingestion seeds persisted DB; MCP opens only after direct owner closes. Cold query excludes dataset generation; MCP startup includes reopen/imports. Warm calls reuse prepared inputs and execute real sparse contractions."
+    },
+    {
+      "facts": 10000,
+      "graph": true,
+      "sizes": {
+        "events": 21470,
+        "facts": 10000,
+        "entity": 439,
+        "identity": 100,
+        "relation": 417,
+        "claim": 10300,
+        "revision": 200
+      },
+      "ingestion_seconds": 2.0709113999910187,
+      "direct_cold_seconds": 2.9588725000066916,
+      "direct_warm_seconds": [
+        0.02570410000043921,
+        0.0240133000042988,
+        0.024373099993681535
+      ],
+      "mcp": {
+        "startup_seconds": 1.7887186000007205,
+        "cold_seconds": 3.2123712000029627,
+        "warm_seconds": [
+          0.09987410000758246,
+          0.09711519999837037,
+          0.09649650000210386
+        ],
+        "engine_seconds": [
+          3.1182822999981,
+          0.0254140000033658,
+          0.0247759999911068,
+          0.025102800005697645
+        ],
+        "structured_bytes": 74961,
+        "warm_overhead_seconds": [
+          0.07446010000421666,
+          0.07233920000726357,
+          0.07139369999640621
+        ]
+      },
+      "direct_warm_median": 0.024373099993681535,
+      "mcp_warm_median": 0.09711519999837037,
+      "independent_oracle": "all totals and bucket bounds passed",
+      "note": "Direct ingestion seeds persisted DB; MCP opens only after direct owner closes. Cold query excludes dataset generation; MCP startup includes reopen/imports. Warm calls reuse prepared inputs and execute real sparse contractions."
+    },
+    {
+      "facts": 100000,
+      "graph": true,
+      "sizes": {
+        "events": 205970,
+        "facts": 100000,
+        "entity": 439,
+        "identity": 100,
+        "relation": 417,
+        "claim": 103000,
+        "revision": 2000
+      },
+      "ingestion_seconds": 21.96406559999741,
+      "direct_cold_seconds": 13.900655599994934,
+      "direct_warm_seconds": [
+        0.2458113000029698,
+        0.24264830000174697,
+        0.24412560000200756
+      ],
+      "mcp": {
+        "startup_seconds": 1.8335380000062287,
+        "cold_seconds": 21.63420539999788,
+        "warm_seconds": [
+          0.3986856999981683,
+          0.3977956000017002,
+          0.3959802000026684
+        ],
+        "engine_seconds": [
+          21.45589429998654,
+          0.24563710000074934,
+          0.24964510000427254,
+          0.24496330000692979
+        ],
+        "structured_bytes": 691482,
+        "warm_overhead_seconds": [
+          0.15304859999741893,
+          0.1481504999974277,
+          0.15101689999573864
+        ]
+      },
+      "direct_warm_median": 0.24412560000200756,
+      "mcp_warm_median": 0.3977956000017002,
+      "independent_oracle": "all totals and bucket bounds passed",
+      "note": "Direct ingestion seeds persisted DB; MCP opens only after direct owner closes. Cold query excludes dataset generation; MCP startup includes reopen/imports. Warm calls reuse prepared inputs and execute real sparse contractions."
+    }
+  ]
+}

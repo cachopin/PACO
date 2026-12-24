@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="449" viewBox="0 0 1200 449" role="img"><title>What moves the upper bound?</title><rect width="1200" height="449" fill="#0b1522"/>
+<text x="44" y="44" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">PACO   /   03     MEASURED OUTPUTS · SYNTHETIC EUR</text>
+<text x="44" y="99" font-family="Arial,Helvetica,sans-serif" font-size="38" fill="#f3f6fa" font-weight="700">What moves the upper bound?</text>
+<path d="M44 124 L1156 124" stroke="#304359" stroke-width="2"/>
+<text x="44" y="201" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#f3f6fa" font-weight="600">Asserted budgets</text>
+<path d="M392 194 L1096 194" stroke="#304359" stroke-width="2"/>
+<path d="M392.0 194 L392.0 194" stroke="#68edcc" stroke-width="8"/>
+<circle cx="392.0" cy="194" r="9" fill="#68edcc"/>
+<circle cx="392.0" cy="194" r="9" fill="#68edcc"/>
+<text x="364.0" y="174" font-family="Consolas,monospace" font-size="19" fill="#68edcc" font-weight="600">320,000</text>
+<text x="44" y="281" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#f3f6fa" font-weight="600">Include opportunity</text>
+<path d="M392 274 L1096 274" stroke="#304359" stroke-width="2"/>
+<path d="M392.0 274 L904.0 274" stroke="#8cbaff" stroke-width="8"/>
+<circle cx="392.0" cy="274" r="9" fill="#68edcc"/>
+<circle cx="904.0" cy="274" r="9" fill="#8cbaff"/>
+<text x="876.0" y="254" font-family="Consolas,monospace" font-size="19" fill="#8cbaff" font-weight="600">400,000</text>
+<text x="44" y="361" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#f3f6fa" font-weight="600">Add conflicting claim</text>
+<path d="M392 354 L1096 354" stroke="#304359" stroke-width="2"/>
+<path d="M392.0 354 L1096.0 354" stroke="#ffc580" stroke-width="8"/>
+<circle cx="392.0" cy="354" r="9" fill="#68edcc"/>
+<circle cx="1096.0" cy="354" r="9" fill="#ffc580"/>
+<text x="1068.0" y="334" font-family="Consolas,monospace" font-size="19" fill="#ffc580" font-weight="600">430,000</text>
+<text x="44" y="418" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#abc1d4" font-weight="400">Each line spans the modeled minimum and maximum. The lower bound stays at EUR 320,000.</text>
+</svg>

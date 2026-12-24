@@ -1,0 +1,47 @@
+name: CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.12', '3.13', '3.14']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: '0.11.29'
+          python-version: ${{ matrix.python }}
+      - run: uv sync --locked --extra mcp --extra playground
+      - run: uv run --locked --extra mcp --extra playground ruff check .
+      - run: uv run --locked --extra mcp --extra playground ruff format --check .
+      - run: uv run --locked --extra mcp --extra playground pytest
+      - run: uv build
+      - name: Install wheel into isolated environment
+        shell: pwsh
+        run: |
+          uv venv work/wheel-smoke --python ${{ matrix.python }}
+          $python = if ($IsWindows) { 'work/wheel-smoke/Scripts/python.exe' } else { 'work/wheel-smoke/bin/python' }
+          $wheel = (Get-ChildItem dist/*.whl).FullName
+          uv pip install --python $python "${wheel}[mcp]"
+          Set-Location work
+          & "../$python" -I -m paco doctor
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "../$python" -I -m paco ledger-example --database installed-example.duckdb
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "../$python" -I -m paco algebra-example
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "../$python" -I -m paco identity-example
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "../$python" -I -m paco emergence-example
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "../$python" -I -m paco shared-knowledge-example
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "../$python" -I -m paco compute-example
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "../$python" -I -m paco.mcp_example
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

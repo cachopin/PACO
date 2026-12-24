@@ -1,0 +1,27 @@
+{
+  "repository": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "license": "mit",
+  "files": {
+    "model.onnx": {
+      "sha256": "79f8cda2b1230585a95ea0514a6f1bd21c5c986ba0529bb3261213a3e195fa6e",
+      "bytes": 428127016,
+      "source_path": "onnx/model.onnx"
+    },
+    "tokenizer.json": {
+      "sha256": "b2116c05e7305eea30394284760789681c5b3440dd4cd9a8c77539da68f9e8a6",
+      "bytes": 17082854,
+      "source_path": "onnx/tokenizer.json"
+    },
+    "config.json": {
+      "sha256": "e08b628c4d46c8601dda34ddb40a7857e5961870b80482382d420db6dfb6e00e",
+      "bytes": 921,
+      "source_path": "onnx/config.json"
+    },
+    "README.md": {
+      "sha256": "f28aebb1babf603b5c5c107670645f2b00e09a2e9a39132293ad0a9a7ab6fa34",
+      "bytes": 6741,
+      "source_path": "README.md"
+    }
+  }
+}

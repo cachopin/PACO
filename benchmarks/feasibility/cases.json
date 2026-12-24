@@ -1,0 +1,16 @@
+[
+["award","The municipality of Valdemora awarded contract C001 to NOVARA SL for 240,000 euros in 2024.","report","C001","Valdemora","NOVARA SL","240000","euros","2024",[240000,240000]],
+["award","According to a second bulletin, Valdemora awarded NOVARA SL contract C001 for 240,000 euros in 2024.","report","C001","Valdemora","NOVARA SL","240000","euros","2024",[240000,240000]],
+["award","NOVARA SL received contract C001 from Valdemora.","report","C001","Valdemora","NOVARA SL","","","",[240000,240000]],
+["award","Valdemora awarded another contract C002 to NOVARA SL for 240,000 euros in 2024.","report","C002","Valdemora","NOVARA SL","240000","euros","2024",[480000,480000]],
+["award","Another source reports that Valdemora awarded C001 to NOVARA SL for 260,000 euros in 2024.","report","C001","Valdemora","NOVARA SL","260000","euros","2024",[480000,500000]],
+["award","Official correction: Valdemora awarded C001 to NOVARA SL for 250,000 euros in 2024.","correction","C001","Valdemora","NOVARA SL","250000","euros","2024",[490000,490000]],
+["award","Did Valdemora award C003 to NOVARA SL for 100,000 euros in 2024?","question","C003","Valdemora","NOVARA SL","100000","euros","2024",[490000,490000]],
+["award","Valdemora might award C004 to NOVARA SL next year.","possibility","C004","Valdemora","NOVARA SL","","","",[490000,490000]],
+["logistics","In 2025, Aster Foods shipped 60 crates to Beacon Stores under shipment S71.","report","S71","Aster Foods","Beacon Stores","60","crates","2025",[60,60]],
+["logistics","Beacon Stores received 60 crates from Aster Foods in 2025 (S71).","report","S71","Aster Foods","Beacon Stores","60","crates","2025",[60,60]],
+["logistics","Was shipment S72 from Aster Foods to Beacon Stores actually 90 crates in 2025?","question","S72","Aster Foods","Beacon Stores","90","crates","2025",[60,60]],
+["logistics","Shipment S73: Beacon Stores was sent 60 crates by Aster Foods in 2025.","report","S73","Aster Foods","Beacon Stores","60","crates","2025",[120,120]],
+["logistics","The manifest lists S71 from Aster Foods to Beacon Stores as 65 crates in 2025.","report","S71","Aster Foods","Beacon Stores","65","crates","2025",[120,125]],
+["logistics","Erratum for S71: in 2025 Aster Foods shipped 62 crates to Beacon Stores.","correction","S71","Aster Foods","Beacon Stores","62","crates","2025",[122,122]]
+]

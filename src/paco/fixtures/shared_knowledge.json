@@ -1,0 +1,352 @@
+{
+  "namespace": "shared-acme",
+  "writers": {
+    "A": {
+      "id": "writer:A",
+      "type": "agent",
+      "agent_id": "agent:A",
+      "run_id": "run:A:001"
+    },
+    "B": {
+      "id": "writer:B",
+      "type": "agent",
+      "agent_id": "agent:B",
+      "run_id": "run:B:001"
+    },
+    "C": {
+      "id": "writer:C",
+      "type": "agent",
+      "agent_id": "agent:C",
+      "run_id": "run:C:001"
+    },
+    "D": {
+      "id": "writer:D",
+      "type": "agent",
+      "agent_id": "agent:D",
+      "run_id": "run:D:001"
+    }
+  },
+  "batches": {
+    "A": [
+      {
+        "id": "event:e:a",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "batch:A",
+        "source_event_id": "A:e:a",
+        "idempotency_key": "A:e:a",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:a",
+          "source_id": "synthetic:finance-email",
+          "source_text": "Synthetic ACME project P 2026 budget EUR 120000.",
+          "author_label": "Finance Director",
+          "observed_at": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:acme",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "batch:A",
+        "source_event_id": "A:acme",
+        "idempotency_key": "A:acme",
+        "payload": {
+          "kind": "entity",
+          "id": "acme",
+          "label": "ACME"
+        }
+      },
+      {
+        "id": "event:budget",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "batch:A",
+        "source_event_id": "A:budget",
+        "idempotency_key": "A:budget",
+        "payload": {
+          "kind": "concept",
+          "id": "budget",
+          "label": "Annual project budget",
+          "concept_kind": "measure",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:budget:contract",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "batch:A",
+        "source_event_id": "A:budget:contract",
+        "idempotency_key": "A:budget:contract",
+        "payload": {
+          "kind": "contract",
+          "id": "budget:contract",
+          "measure_id": "budget",
+          "grain": [
+            "organization",
+            "project",
+            "period"
+          ],
+          "unit": "EUR",
+          "aggregation": "SUM",
+          "temporal_rule": "valid_at",
+          "overlap_policy": "non_additive",
+          "version": 1,
+          "status": "confirmed",
+          "evidence_refs": [
+            "e:a"
+          ]
+        }
+      },
+      {
+        "id": "event:budget:fact",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "batch:A",
+        "source_event_id": "A:budget:fact",
+        "idempotency_key": "A:budget:fact",
+        "payload": {
+          "kind": "fact",
+          "id": "budget:fact",
+          "contract_id": "budget:contract",
+          "grain_key": {
+            "organization": "acme",
+            "project": "P",
+            "period": "2026"
+          },
+          "scope": "ACME project P annual budget 2026"
+        }
+      },
+      {
+        "id": "event:budget:a",
+        "recorded_at": "2026-01-01T00:00:00Z",
+        "transaction_id": "batch:A",
+        "source_event_id": "A:budget:a",
+        "idempotency_key": "A:budget:a",
+        "payload": {
+          "kind": "claim",
+          "id": "budget:a",
+          "fact_id": "budget:fact",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme"
+          },
+          "predicate_ref": "budget",
+          "value": "120000.00",
+          "unit": "EUR",
+          "modality": "asserted",
+          "evidence_refs": [
+            "e:a"
+          ],
+          "valid_from": "2026-01-01T00:00:00Z",
+          "valid_to": "2027-01-01T00:00:00Z"
+        },
+        "authority": {
+          "authority_id": "reported:budget-owner",
+          "scope": "project:P",
+          "evidence_refs": [
+            "e:a"
+          ]
+        },
+        "verification": {
+          "status": "reported",
+          "verifier_id": "finance-import",
+          "method": "structured-input",
+          "evidence_refs": [
+            "e:a"
+          ]
+        },
+        "reported_confidence": "0.99"
+      }
+    ],
+    "B": [
+      {
+        "id": "event:e:b",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "batch:B",
+        "source_event_id": "B:e:b",
+        "idempotency_key": "B:e:b",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:b",
+          "source_id": "synthetic:registry-review",
+          "source_text": "Synthetic review explicitly confirms ACME and ACME SL are the same organization.",
+          "author_label": "Registry reviewer",
+          "observed_at": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:acme-sl",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "batch:B",
+        "source_event_id": "B:acme-sl",
+        "idempotency_key": "B:acme-sl",
+        "payload": {
+          "kind": "entity",
+          "id": "acme-sl",
+          "label": "ACME SL"
+        }
+      },
+      {
+        "id": "event:identity:acme",
+        "recorded_at": "2026-01-02T00:00:00Z",
+        "transaction_id": "batch:B",
+        "source_event_id": "B:identity:acme",
+        "idempotency_key": "B:identity:acme",
+        "payload": {
+          "kind": "identity",
+          "id": "identity:acme",
+          "left": "acme",
+          "right": "acme-sl",
+          "relation": "same_as",
+          "evidence_refs": [
+            "e:b"
+          ]
+        }
+      }
+    ],
+    "C": [
+      {
+        "id": "event:e:c",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "batch:C",
+        "source_event_id": "C:e:c",
+        "idempotency_key": "C:e:c",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:c",
+          "source_id": "synthetic:industry-review",
+          "source_text": "Synthetic ACME industry memberships: food and manufacturing.",
+          "author_label": "Research analyst",
+          "observed_at": "2026-01-03T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:industry",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "batch:C",
+        "source_event_id": "C:industry",
+        "idempotency_key": "C:industry",
+        "payload": {
+          "kind": "concept",
+          "id": "industry",
+          "label": "Industry",
+          "concept_kind": "relation",
+          "status": "confirmed"
+        }
+      },
+      {
+        "id": "event:food",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "batch:C",
+        "source_event_id": "C:food",
+        "idempotency_key": "C:food",
+        "payload": {
+          "kind": "entity",
+          "id": "food",
+          "label": "Food"
+        }
+      },
+      {
+        "id": "event:manufacturing",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "batch:C",
+        "source_event_id": "C:manufacturing",
+        "idempotency_key": "C:manufacturing",
+        "payload": {
+          "kind": "entity",
+          "id": "manufacturing",
+          "label": "Manufacturing"
+        }
+      },
+      {
+        "id": "event:industry:food",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "batch:C",
+        "source_event_id": "C:industry:food",
+        "idempotency_key": "C:industry:food",
+        "payload": {
+          "kind": "relation",
+          "id": "industry:food",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme"
+          },
+          "predicate_ref": "industry",
+          "object_ref": {
+            "kind": "entity",
+            "id": "food"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:c"
+          ]
+        }
+      },
+      {
+        "id": "event:industry:manufacturing",
+        "recorded_at": "2026-01-03T00:00:00Z",
+        "transaction_id": "batch:C",
+        "source_event_id": "C:industry:manufacturing",
+        "idempotency_key": "C:industry:manufacturing",
+        "payload": {
+          "kind": "relation",
+          "id": "industry:manufacturing",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme"
+          },
+          "predicate_ref": "industry",
+          "object_ref": {
+            "kind": "entity",
+            "id": "manufacturing"
+          },
+          "modality": "asserted",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "evidence_refs": [
+            "e:c"
+          ]
+        }
+      }
+    ],
+    "D": [
+      {
+        "id": "event:e:d",
+        "recorded_at": "2026-01-04T00:00:00Z",
+        "transaction_id": "batch:D",
+        "source_event_id": "D:e:d",
+        "idempotency_key": "D:e:d",
+        "payload": {
+          "kind": "evidence",
+          "id": "e:d",
+          "source_id": "synthetic:conflicting-budget",
+          "source_text": "Synthetic independent analyst reports EUR 150000 for the same ACME project P budget.",
+          "author_label": "External analyst",
+          "observed_at": "2026-01-04T00:00:00Z"
+        }
+      },
+      {
+        "id": "event:budget:d",
+        "recorded_at": "2026-01-04T00:00:00Z",
+        "transaction_id": "batch:D",
+        "source_event_id": "D:budget:d",
+        "idempotency_key": "D:budget:d",
+        "payload": {
+          "kind": "claim",
+          "id": "budget:d",
+          "fact_id": "budget:fact",
+          "subject_ref": {
+            "kind": "entity",
+            "id": "acme"
+          },
+          "predicate_ref": "budget",
+          "value": "150000.00",
+          "unit": "EUR",
+          "modality": "asserted",
+          "evidence_refs": [
+            "e:d"
+          ],
+          "valid_from": "2026-01-01T00:00:00Z",
+          "valid_to": "2027-01-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

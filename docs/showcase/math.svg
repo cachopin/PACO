@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="522" viewBox="0 0 1200 522" role="img"><title>Six mathematical tools</title><rect width="1200" height="522" fill="#0b1522"/>
+<text x="44" y="44" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">PACO   /   05     CONCEPTS · FINITE IMPLEMENTATIONS</text>
+<text x="44" y="99" font-family="Arial,Helvetica,sans-serif" font-size="38" fill="#f3f6fa" font-weight="700">Six mathematical tools</text>
+<path d="M44 124 L1156 124" stroke="#304359" stroke-width="2"/>
+<text x="44" y="174" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">01</text>
+<text x="86" y="174" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#f3f6fa" font-weight="700">Sparse tensors</text>
+<text x="44" y="221" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#68edcc" font-weight="400">Boolean paths → one inclusion</text>
+<text x="44" y="256" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#abc1d4" font-weight="400">Sum each reachable fact once</text>
+<path d="M44 285 L384 285" stroke="#304359" stroke-width="2"/>
+<text x="424" y="174" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">02</text>
+<text x="466" y="174" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#f3f6fa" font-weight="700">Quotients</text>
+<text x="424" y="221" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#68edcc" font-weight="400">acme ∼ acme-sl</text>
+<text x="424" y="256" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#abc1d4" font-weight="400">Project reviewed identities</text>
+<path d="M424 285 L764 285" stroke="#304359" stroke-width="2"/>
+<text x="804" y="174" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">03</text>
+<text x="846" y="174" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#f3f6fa" font-weight="700">Provenance</text>
+<text x="804" y="221" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#68edcc" font-weight="400">e:a OR e:alt</text>
+<text x="804" y="256" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#abc1d4" font-weight="400">Track alternative support</text>
+<path d="M804 285 L1144 285" stroke="#304359" stroke-width="2"/>
+<text x="44" y="354" font-family="Consolas,monospace" font-size="18" fill="#68edcc" font-weight="600">04</text>
+<text x="86" y="354" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#f3f6fa" font-weight="700">Intervals</text>
+<text x="44" y="401" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#68edcc" font-weight="400">[320, 400] + [0, 30]</text>
+<text x="44" y="436" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#abc1d4" font-weight="400">Enclose modeled totals in kEUR</text>
+<path d="M44 465 L384 465" stroke="#304359" stroke-width="2"/>
+<text x="424" y="354" font-family="Consolas,monospace" font-size="18" fill="#ffc580" font-weight="600">05</text>
+<text x="466" y="354" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#f3f6fa" font-weight="700">Polynomial functors</text>
+<text x="424" y="401" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#ffc580" font-weight="400">Shapes with named positions</text>
+<text x="424" y="436" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#abc1d4" font-weight="400">Compose finite record forms</text>
+<path d="M424 465 L764 465" stroke="#304359" stroke-width="2"/>
+<text x="804" y="354" font-family="Consolas,monospace" font-size="18" fill="#ffc580" font-weight="600">06</text>
+<text x="846" y="354" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#f3f6fa" font-weight="700">Concept lattices</text>
+<text x="804" y="401" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#ffc580" font-weight="400">Objects ↔ shared attributes</text>
+<text x="804" y="436" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#abc1d4" font-weight="400">Discover candidate groups</text>
+<path d="M804 465 L1144 465" stroke="#304359" stroke-width="2"/>
+<text x="44" y="498" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#abc1d4" font-weight="400">Teal  /  computation and governance                         Amber  /  experimental structure discovery</text>
+</svg>

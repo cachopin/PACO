@@ -1,0 +1,1732 @@
+[
+  {
+    "id": "message-000",
+    "split": "dev",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "ACME tiene un presupuesto de 1000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "1000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-001",
+    "split": "dev",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Orion has a budget of 2000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "2000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-002",
+    "split": "dev",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Globex tiene un coste de 3000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "3000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-003",
+    "split": "dev",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Delta has a cost of 4000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "4000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-004",
+    "split": "dev",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Norte tiene un presupuesto de 5000 euros.",
+    "entities": [
+      "Norte"
+    ],
+    "facts": [
+      [
+        "Norte",
+        "5000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-005",
+    "split": "dev",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Atlas has a budget of 6000 euros.",
+    "entities": [
+      "Atlas"
+    ],
+    "facts": [
+      [
+        "Atlas",
+        "6000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-006",
+    "split": "dev",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Sol podría tener un coste de 7000 euros.",
+    "entities": [
+      "Sol"
+    ],
+    "facts": [
+      [
+        "Sol",
+        "7000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-007",
+    "split": "dev",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Nova might have a cost of 8000 euros.",
+    "entities": [
+      "Nova"
+    ],
+    "facts": [
+      [
+        "Nova",
+        "8000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-008",
+    "split": "dev",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Vega podría tener un presupuesto de 9000 euros.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [
+      [
+        "Vega",
+        "9000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-009",
+    "split": "dev",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Luna might have a budget of 10000 euros.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [
+      [
+        "Luna",
+        "10000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-010",
+    "split": "dev",
+    "language": "es",
+    "domain": "logistics",
+    "text": "ACME tiene un coste de 11000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "11000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-011",
+    "split": "dev",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Orion has a cost of 12000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "12000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-012",
+    "split": "dev",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Globex tiene un presupuesto de 13000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "13000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-013",
+    "split": "dev",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Delta has a budget of 14000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "14000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-014",
+    "split": "dev",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Pablo trabaja en Norte.",
+    "entities": [
+      "Pablo",
+      "Norte"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Pablo",
+        "Norte"
+      ]
+    ]
+  },
+  {
+    "id": "message-015",
+    "split": "dev",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Alice works at Atlas.",
+    "entities": [
+      "Alice",
+      "Atlas"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Alice",
+        "Atlas"
+      ]
+    ]
+  },
+  {
+    "id": "message-016",
+    "split": "dev",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Gracias por la reunión de hoy.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-017",
+    "split": "dev",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Thank you for the meeting today.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-018",
+    "split": "dev",
+    "language": "es",
+    "domain": "logistics",
+    "text": "No sabemos el coste de Vega.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-019",
+    "split": "dev",
+    "language": "en",
+    "domain": "logistics",
+    "text": "The cost for Luna is unknown.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-020",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "ACME tiene un presupuesto de 21000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "21000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-021",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Orion has a budget of 22000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "22000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-022",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Globex tiene un coste de 23000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "23000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-023",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Delta has a cost of 24000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "24000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-024",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Norte tiene un presupuesto de 25000 euros.",
+    "entities": [
+      "Norte"
+    ],
+    "facts": [
+      [
+        "Norte",
+        "25000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-025",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Atlas has a budget of 26000 euros.",
+    "entities": [
+      "Atlas"
+    ],
+    "facts": [
+      [
+        "Atlas",
+        "26000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-026",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Sol podría tener un coste de 27000 euros.",
+    "entities": [
+      "Sol"
+    ],
+    "facts": [
+      [
+        "Sol",
+        "27000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-027",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Nova might have a cost of 28000 euros.",
+    "entities": [
+      "Nova"
+    ],
+    "facts": [
+      [
+        "Nova",
+        "28000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-028",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Vega podría tener un presupuesto de 29000 euros.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [
+      [
+        "Vega",
+        "29000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-029",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Luna might have a budget of 30000 euros.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [
+      [
+        "Luna",
+        "30000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-030",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "ACME tiene un coste de 31000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "31000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-031",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Orion has a cost of 32000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "32000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-032",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Globex tiene un presupuesto de 33000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "33000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-033",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Delta has a budget of 34000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "34000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-034",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Pablo trabaja en Norte.",
+    "entities": [
+      "Pablo",
+      "Norte"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Pablo",
+        "Norte"
+      ]
+    ]
+  },
+  {
+    "id": "message-035",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Alice works at Atlas.",
+    "entities": [
+      "Alice",
+      "Atlas"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Alice",
+        "Atlas"
+      ]
+    ]
+  },
+  {
+    "id": "message-036",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Gracias por la reunión de hoy.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-037",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Thank you for the meeting today.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-038",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "No sabemos el coste de Vega.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-039",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "The cost for Luna is unknown.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-040",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "ACME tiene un presupuesto de 41000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "41000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-041",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Orion has a budget of 42000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "42000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-042",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Globex tiene un coste de 43000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "43000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-043",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Delta has a cost of 44000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "44000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-044",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Norte tiene un presupuesto de 45000 euros.",
+    "entities": [
+      "Norte"
+    ],
+    "facts": [
+      [
+        "Norte",
+        "45000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-045",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Atlas has a budget of 46000 euros.",
+    "entities": [
+      "Atlas"
+    ],
+    "facts": [
+      [
+        "Atlas",
+        "46000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-046",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Sol podría tener un coste de 47000 euros.",
+    "entities": [
+      "Sol"
+    ],
+    "facts": [
+      [
+        "Sol",
+        "47000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-047",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Nova might have a cost of 48000 euros.",
+    "entities": [
+      "Nova"
+    ],
+    "facts": [
+      [
+        "Nova",
+        "48000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-048",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Vega podría tener un presupuesto de 49000 euros.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [
+      [
+        "Vega",
+        "49000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-049",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Luna might have a budget of 50000 euros.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [
+      [
+        "Luna",
+        "50000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-050",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "ACME tiene un coste de 51000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "51000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-051",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Orion has a cost of 52000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "52000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-052",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Globex tiene un presupuesto de 53000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "53000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-053",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Delta has a budget of 54000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "54000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-054",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Pablo trabaja en Norte.",
+    "entities": [
+      "Pablo",
+      "Norte"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Pablo",
+        "Norte"
+      ]
+    ]
+  },
+  {
+    "id": "message-055",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Alice works at Atlas.",
+    "entities": [
+      "Alice",
+      "Atlas"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Alice",
+        "Atlas"
+      ]
+    ]
+  },
+  {
+    "id": "message-056",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Gracias por la reunión de hoy.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-057",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Thank you for the meeting today.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-058",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "No sabemos el coste de Vega.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-059",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "The cost for Luna is unknown.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-060",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "ACME tiene un presupuesto de 61000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "61000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-061",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Orion has a budget of 62000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "62000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-062",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Globex tiene un coste de 63000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "63000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-063",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Delta has a cost of 64000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "64000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-064",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Norte tiene un presupuesto de 65000 euros.",
+    "entities": [
+      "Norte"
+    ],
+    "facts": [
+      [
+        "Norte",
+        "65000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-065",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Atlas has a budget of 66000 euros.",
+    "entities": [
+      "Atlas"
+    ],
+    "facts": [
+      [
+        "Atlas",
+        "66000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-066",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Sol podría tener un coste de 67000 euros.",
+    "entities": [
+      "Sol"
+    ],
+    "facts": [
+      [
+        "Sol",
+        "67000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-067",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Nova might have a cost of 68000 euros.",
+    "entities": [
+      "Nova"
+    ],
+    "facts": [
+      [
+        "Nova",
+        "68000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-068",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Vega podría tener un presupuesto de 69000 euros.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [
+      [
+        "Vega",
+        "69000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-069",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Luna might have a budget of 70000 euros.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [
+      [
+        "Luna",
+        "70000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-070",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "ACME tiene un coste de 71000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "71000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-071",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Orion has a cost of 72000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "72000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-072",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Globex tiene un presupuesto de 73000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "73000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-073",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Delta has a budget of 74000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "74000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-074",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Pablo trabaja en Norte.",
+    "entities": [
+      "Pablo",
+      "Norte"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Pablo",
+        "Norte"
+      ]
+    ]
+  },
+  {
+    "id": "message-075",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Alice works at Atlas.",
+    "entities": [
+      "Alice",
+      "Atlas"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Alice",
+        "Atlas"
+      ]
+    ]
+  },
+  {
+    "id": "message-076",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Gracias por la reunión de hoy.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-077",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Thank you for the meeting today.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-078",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "No sabemos el coste de Vega.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-079",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "The cost for Luna is unknown.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-080",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "ACME tiene un presupuesto de 81000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "81000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-081",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Orion has a budget of 82000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "82000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-082",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Globex tiene un coste de 83000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "83000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-083",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Delta has a cost of 84000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "84000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-084",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Norte tiene un presupuesto de 85000 euros.",
+    "entities": [
+      "Norte"
+    ],
+    "facts": [
+      [
+        "Norte",
+        "85000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-085",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Atlas has a budget of 86000 euros.",
+    "entities": [
+      "Atlas"
+    ],
+    "facts": [
+      [
+        "Atlas",
+        "86000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-086",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Sol podría tener un coste de 87000 euros.",
+    "entities": [
+      "Sol"
+    ],
+    "facts": [
+      [
+        "Sol",
+        "87000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-087",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Nova might have a cost of 88000 euros.",
+    "entities": [
+      "Nova"
+    ],
+    "facts": [
+      [
+        "Nova",
+        "88000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-088",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Vega podría tener un presupuesto de 89000 euros.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [
+      [
+        "Vega",
+        "89000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-089",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Luna might have a budget of 90000 euros.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [
+      [
+        "Luna",
+        "90000",
+        "EUR",
+        "hypothetical"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-090",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "ACME tiene un coste de 91000 euros.",
+    "entities": [
+      "ACME"
+    ],
+    "facts": [
+      [
+        "ACME",
+        "91000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-091",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Orion has a cost of 92000 euros.",
+    "entities": [
+      "Orion"
+    ],
+    "facts": [
+      [
+        "Orion",
+        "92000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-092",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Globex tiene un presupuesto de 93000 euros.",
+    "entities": [
+      "Globex"
+    ],
+    "facts": [
+      [
+        "Globex",
+        "93000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-093",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Delta has a budget of 94000 euros.",
+    "entities": [
+      "Delta"
+    ],
+    "facts": [
+      [
+        "Delta",
+        "94000",
+        "EUR",
+        "asserted"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "id": "message-094",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "Pablo trabaja en Norte.",
+    "entities": [
+      "Pablo",
+      "Norte"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Pablo",
+        "Norte"
+      ]
+    ]
+  },
+  {
+    "id": "message-095",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "Alice works at Atlas.",
+    "entities": [
+      "Alice",
+      "Atlas"
+    ],
+    "facts": [],
+    "relations": [
+      [
+        "Alice",
+        "Atlas"
+      ]
+    ]
+  },
+  {
+    "id": "message-096",
+    "split": "heldout",
+    "language": "es",
+    "domain": "sustainability",
+    "text": "Gracias por la reunión de hoy.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-097",
+    "split": "heldout",
+    "language": "en",
+    "domain": "sustainability",
+    "text": "Thank you for the meeting today.",
+    "entities": [],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-098",
+    "split": "heldout",
+    "language": "es",
+    "domain": "logistics",
+    "text": "No sabemos el coste de Vega.",
+    "entities": [
+      "Vega"
+    ],
+    "facts": [],
+    "relations": []
+  },
+  {
+    "id": "message-099",
+    "split": "heldout",
+    "language": "en",
+    "domain": "logistics",
+    "text": "The cost for Luna is unknown.",
+    "entities": [
+      "Luna"
+    ],
+    "facts": [],
+    "relations": []
+  }
+]

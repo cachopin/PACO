@@ -1,0 +1,292 @@
+{
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "python": "3.11.15",
+    "physical_ram_bytes": 34269589504
+  },
+  "distribution": "One subject; unique project grain; exact integer EUR i%97+1; 10% optional hypothetical; 5% signed negative; up to four round-robin writers (1k uses one, 10k uses four); 1000-fact atomic batches. No dimensions or entity merges in scale fixture.",
+  "method": "Single trial per size; no result cache. Initial ingestion/query runs overlapped local regression testing. Final query rechecks below ran after the final 162-pass suite completed. First includes process JIT/import costs; repeated reconstructs snapshot. Provenance instrumented regions overlap selection/path timing. RSS/peak includes interpreter, libraries and earlier measurements; not isolated allocation.",
+  "measurements": [
+    {
+      "facts": 1000,
+      "events": 2006,
+      "ingestion_seconds": 57.21291030000066,
+      "memory_after_ingestion": {
+        "rss_bytes": 101421056,
+        "peak_rss_bytes": 115146752
+      },
+      "queries": {
+        "first": {
+          "snapshot_seconds": 0.02681480000319425,
+          "semantic_planning_seconds": 5.740000051446259e-05,
+          "selection_seconds": 0.05660110000098939,
+          "sparse_path_seconds": 1.9999788491986692e-07,
+          "sparse_numeric_seconds": 1.9153122999996413,
+          "provenance_finalization_seconds": 0.009234299999661744,
+          "provenance_construction_seconds": 0.04764599998816266,
+          "total_seconds": 2.0254552000005788,
+          "wall_seconds": 2.048925999999483,
+          "memory": {
+            "rss_bytes": 209383424,
+            "peak_rss_bytes": 209383424
+          },
+          "bounds": {
+            "lower": "38435",
+            "upper": "43221"
+          },
+          "backends": [
+            "sparse-coo-int64",
+            "sparse-coo-int64"
+          ]
+        },
+        "repeated": {
+          "snapshot_seconds": 0.025258500001655193,
+          "semantic_planning_seconds": 7.14999987394549e-05,
+          "selection_seconds": 0.0955324999995355,
+          "sparse_path_seconds": 2.00001522898674e-07,
+          "sparse_numeric_seconds": 0.021442400000523776,
+          "provenance_finalization_seconds": 0.008314200000313576,
+          "provenance_construction_seconds": 0.03816170000573038,
+          "total_seconds": 0.16928120000011404,
+          "wall_seconds": 0.1830255999993824,
+          "memory": {
+            "rss_bytes": 214487040,
+            "peak_rss_bytes": 214487040
+          },
+          "bounds": {
+            "lower": "38435",
+            "upper": "43221"
+          },
+          "backends": [
+            "sparse-coo-int64",
+            "sparse-coo-int64"
+          ]
+        },
+        "after_append": {
+          "snapshot_seconds": 0.06292059999759658,
+          "semantic_planning_seconds": 6.579999899258837e-05,
+          "selection_seconds": 0.04861990000063088,
+          "sparse_path_seconds": 1.9999788491986692e-07,
+          "sparse_numeric_seconds": 0.021227399996860186,
+          "provenance_finalization_seconds": 0.008364899997104658,
+          "provenance_construction_seconds": 0.037877799946727464,
+          "total_seconds": 0.15951509999649716,
+          "wall_seconds": 0.17342049999933806,
+          "memory": {
+            "rss_bytes": 216420352,
+            "peak_rss_bytes": 216633344
+          },
+          "bounds": {
+            "lower": "38435",
+            "upper": "43221"
+          }
+        }
+      },
+      "writer_count": 1
+    },
+    {
+      "facts": 10000,
+      "events": 20006,
+      "ingestion_seconds": 570.5575602999997,
+      "memory_after_ingestion": {
+        "rss_bytes": 328966144,
+        "peak_rss_bytes": 351662080
+      },
+      "queries": {
+        "first": {
+          "snapshot_seconds": 0.610026000002108,
+          "semantic_planning_seconds": 7.680000271648169e-05,
+          "selection_seconds": 0.6505891999986488,
+          "sparse_path_seconds": 3.00002284348011e-07,
+          "sparse_numeric_seconds": 0.3770192000010866,
+          "provenance_finalization_seconds": 0.08757469999909517,
+          "provenance_construction_seconds": 0.38795270016998984,
+          "total_seconds": 2.142412500001228,
+          "wall_seconds": 2.1832552000014402,
+          "memory": {
+            "rss_bytes": 380436480,
+            "peak_rss_bytes": 386293760
+          },
+          "bounds": {
+            "lower": "391724",
+            "upper": "440724"
+          },
+          "backends": [
+            "sparse-coo-int64",
+            "sparse-coo-int64"
+          ]
+        },
+        "repeated": {
+          "snapshot_seconds": 0.4802462999978161,
+          "semantic_planning_seconds": 8.570000136387534e-05,
+          "selection_seconds": 0.7228691999989678,
+          "sparse_path_seconds": 2.00001522898674e-07,
+          "sparse_numeric_seconds": 0.2096440999994229,
+          "provenance_finalization_seconds": 0.08672310000110883,
+          "provenance_construction_seconds": 0.5902743998121878,
+          "total_seconds": 2.1410182999970857,
+          "wall_seconds": 2.1947488999976486,
+          "memory": {
+            "rss_bytes": 417091584,
+            "peak_rss_bytes": 438689792
+          },
+          "bounds": {
+            "lower": "391724",
+            "upper": "440724"
+          },
+          "backends": [
+            "sparse-coo-int64",
+            "sparse-coo-int64"
+          ]
+        },
+        "after_append": {
+          "snapshot_seconds": 0.5699682999984361,
+          "semantic_planning_seconds": 6.749999738531187e-05,
+          "selection_seconds": 0.6877463000018906,
+          "sparse_path_seconds": 3.9999940781854093e-07,
+          "sparse_numeric_seconds": 0.20970669999951497,
+          "provenance_finalization_seconds": 0.3159109999978682,
+          "provenance_construction_seconds": 0.6181859002754209,
+          "total_seconds": 1.9963448999988032,
+          "wall_seconds": 2.0487969999994675,
+          "memory": {
+            "rss_bytes": 420986880,
+            "peak_rss_bytes": 445394944
+          },
+          "bounds": {
+            "lower": "391724",
+            "upper": "440724"
+          }
+        }
+      },
+      "writer_count": 4
+    }
+  ],
+  "100000_facts": {
+    "status": "not_run",
+    "reason": "Exploratory gate: ingestion uses per-event SQL round trips and full-prefix replay per batch. 100k requires 200006 events and exceeds the default 100M sparse product cap for 100k x 100k nnz. Do not relax caps or introduce distributed storage to manufacture a scalability claim; optimize local ingestion/indexing first."
+  },
+  "final_query_recheck": {
+    "1000": {
+      "first": {
+        "snapshot_seconds": 0.03542539999762084,
+        "semantic_planning_seconds": 5.869999949936755e-05,
+        "selection_seconds": 0.058085799999389565,
+        "sparse_path_seconds": 2.999986463692039e-07,
+        "sparse_numeric_seconds": 1.8746059000004607,
+        "provenance_finalization_seconds": 0.009253799998987233,
+        "provenance_construction_seconds": 0.04829400001835893,
+        "total_seconds": 1.9937666000005265,
+        "wall_seconds": 2.0181830000001355,
+        "memory": {
+          "rss_bytes": 192282624,
+          "peak_rss_bytes": 192282624
+        },
+        "bounds": {
+          "lower": "38435",
+          "upper": "43221"
+        }
+      },
+      "repeated": {
+        "snapshot_seconds": 0.03218360000028042,
+        "semantic_planning_seconds": 6.519999806187116e-05,
+        "selection_seconds": 0.08459539999967092,
+        "sparse_path_seconds": 2.999986463692039e-07,
+        "sparse_numeric_seconds": 0.020983000002161134,
+        "provenance_finalization_seconds": 0.00813190000189934,
+        "provenance_construction_seconds": 0.07516690000556991,
+        "total_seconds": 0.16323049999846262,
+        "wall_seconds": 0.17661840000073425,
+        "memory": {
+          "rss_bytes": 195026944,
+          "peak_rss_bytes": 195088384
+        },
+        "bounds": {
+          "lower": "38435",
+          "upper": "43221"
+        }
+      },
+      "after_append": {
+        "snapshot_seconds": 0.054289799998514354,
+        "semantic_planning_seconds": 6.930000017746352e-05,
+        "selection_seconds": 0.04873130000123638,
+        "sparse_path_seconds": 2.999986463692039e-07,
+        "sparse_numeric_seconds": 0.020897999998851446,
+        "provenance_finalization_seconds": 0.008212199998524738,
+        "provenance_construction_seconds": 0.03861920000053942,
+        "total_seconds": 0.14827040000091074,
+        "wall_seconds": 0.16115060000083758,
+        "memory": {
+          "rss_bytes": 205111296,
+          "peak_rss_bytes": 205303808
+        },
+        "bounds": {
+          "lower": "38435",
+          "upper": "43221"
+        }
+      }
+    },
+    "10000": {
+      "first": {
+        "snapshot_seconds": 0.4709551999985706,
+        "semantic_planning_seconds": 7.499999992433004e-05,
+        "selection_seconds": 0.7460606999993615,
+        "sparse_path_seconds": 2.00001522898674e-07,
+        "sparse_numeric_seconds": 0.35750060000282247,
+        "provenance_finalization_seconds": 0.0862474999994447,
+        "provenance_construction_seconds": 0.5298479997982213,
+        "total_seconds": 1.8535607999983768,
+        "wall_seconds": 1.8883839000009175,
+        "memory": {
+          "rss_bytes": 331702272,
+          "peak_rss_bytes": 342409216
+        },
+        "bounds": {
+          "lower": "391724",
+          "upper": "440724"
+        }
+      },
+      "repeated": {
+        "snapshot_seconds": 0.5988194000019575,
+        "semantic_planning_seconds": 7.519999780924991e-05,
+        "selection_seconds": 0.6790862000016205,
+        "sparse_path_seconds": 2.00001522898674e-07,
+        "sparse_numeric_seconds": 0.40341799999805517,
+        "provenance_finalization_seconds": 0.08607549999942421,
+        "provenance_construction_seconds": 0.5761423997537349,
+        "total_seconds": 1.973882300000696,
+        "wall_seconds": 2.0243048000011186,
+        "memory": {
+          "rss_bytes": 358952960,
+          "peak_rss_bytes": 393072640
+        },
+        "bounds": {
+          "lower": "391724",
+          "upper": "440724"
+        }
+      },
+      "after_append": {
+        "snapshot_seconds": 0.49503180000101565,
+        "semantic_planning_seconds": 7.139999797800556e-05,
+        "selection_seconds": 0.8730381999994279,
+        "sparse_path_seconds": 6.999980541877449e-07,
+        "sparse_numeric_seconds": 0.22388620000128867,
+        "provenance_finalization_seconds": 0.10658219999822904,
+        "provenance_construction_seconds": 0.7957971997784625,
+        "total_seconds": 2.161017599999468,
+        "wall_seconds": 2.214643800001795,
+        "memory": {
+          "rss_bytes": 380694528,
+          "peak_rss_bytes": 400007168
+        },
+        "bounds": {
+          "lower": "391724",
+          "upper": "440724"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+[build-system]
+requires = ["uv_build>=0.11.29,<0.12"]
+build-backend = "uv_build"
+
+[project]
+name = "paco-engine"
+version = "0.0.1"
+description = "Polynomial Algebra for Composable Ontologies — experimental local knowledge engine"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.4,<2",
+    "numpy>=2,<3",
+    "pydantic>=2.12,<3",
+    "scipy>=1.14,<2",
+    "sparse>=0.17,<1",
+    "typer>=0.24,<1",
+]
+
+[project.scripts]
+paco = "paco.cli:app"
+
+[project.optional-dependencies]
+mcp = [
+    "mcp==1.27.1",
+]
+local-ai = [
+    "llama-cpp-python==0.3.19",
+    "onnxruntime==1.32.0",
+    "tokenizers==0.23.3",
+]
+playground = [
+    "mcp==1.27.1",
+    "plotly>=6,<7",
+    "streamlit>=1.68,<2",
+]
+
+[[tool.uv.index]]
+name = "llama-cpu"
+url = "https://abetlen.github.io/llama-cpp-python/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+llama-cpp-python = { index = "llama-cpu" }
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+    "hypothesis>=6,<7",
+    "ruff>=0.11,<1",
+    "playwright>=1.50,<2",
+]
+
+[tool.uv.build-backend]
+module-name = "paco"
+source-include = ["tests/**", "docs/showcase/*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers --import-mode=importlib"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["work", "outputs", "dist", ".uv-cache", ".python"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "event:evidence:industry",
+    "recorded_at": "2026-01-04T00:00:00Z",
+    "transaction_id": "synthetic:late-industry",
+    "payload": {
+      "kind": "evidence",
+      "id": "evidence:industry",
+      "source_id": "synthetic:late-industry",
+      "source_text": "Synthetic example: ACME operates in the food industry.",
+      "observed_at": "2026-01-04T00:00:00Z"
+    }
+  },
+  {
+    "id": "event:entity:food",
+    "recorded_at": "2026-01-04T00:00:00Z",
+    "transaction_id": "synthetic:late-industry",
+    "payload": {
+      "kind": "entity",
+      "id": "entity:food",
+      "label": "Food industry"
+    }
+  },
+  {
+    "id": "event:predicate:industry",
+    "recorded_at": "2026-01-04T00:00:00Z",
+    "transaction_id": "synthetic:late-industry",
+    "payload": {
+      "kind": "concept",
+      "id": "predicate:industry",
+      "label": "Industry",
+      "concept_kind": "relation",
+      "status": "candidate"
+    }
+  },
+  {
+    "id": "event:relation:acme-industry",
+    "recorded_at": "2026-01-04T00:00:00Z",
+    "transaction_id": "synthetic:late-industry",
+    "payload": {
+      "kind": "relation",
+      "id": "relation:acme-industry",
+      "subject_ref": {
+        "kind": "entity",
+        "id": "entity:acme"
+      },
+      "predicate_ref": "predicate:industry",
+      "object_ref": {
+        "kind": "entity",
+        "id": "entity:food"
+      },
+      "modality": "asserted",
+      "evidence_refs": [
+        "evidence:industry"
+      ],
+      "valid_from": "2026-01-01T00:00:00Z"
+    }
+  }
+]
